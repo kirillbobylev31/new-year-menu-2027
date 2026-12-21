@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогоднее меню на 6 взрослых</title>
+<meta name="description" content="Новогодний стол на 6 взрослых: закуски, салаты, утка с апельсинами, десерт, напитки, список покупок и тайминг на 30 и 31 декабря.">
+<meta property="og:title" content="Новогоднее меню на 6 взрослых">
+<meta property="og:description" content="Меню, список покупок и тайминг подготовки к Новому году.">
+<meta property="og:image" content="images/hero.jpg">
+<meta name="theme-color" content="#1b1410">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#17110e; --bg2:#1f1713; --card:#251b16; --line:#3a2a22;
+  --text:#f4eadf; --muted:#c9b8a6; --dim:#9d8a78;
+  --gold:#d9b26a; --gold2:#f0d49a; --red:#a8323a; --green:#3f6b4a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;margin:0;font-weight:700;letter-spacing:.01em}
+.wrap{width:min(1120px,100% - 32px);margin:0 auto}
+
+/* Hero */
+.hero{position:relative;min-height:clamp(420px,72vh,640px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,17,14,.15) 0%,rgba(23,17,14,.55) 55%,rgba(23,17,14,1) 100%)}
+.hero .wrap{position:relative;z-index:1;padding:0 0 36px}
+.eyebrow{display:inline-block;color:var(--gold2);font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.02;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.hero p{margin:14px 0 0;max-width:560px;color:#ecdfd0;font-size:clamp(15px,2.2vw,18px)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.facts span{border:1px solid rgba(217,178,106,.45);background:rgba(23,17,14,.45);backdrop-filter:blur(6px);border-radius:999px;padding:6px 13px;font-size:14px;color:var(--gold2)}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(23,17,14,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav a{flex:none;color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border-radius:999px}
+.nav a:hover{color:var(--gold2)}
+
+section{padding:44px 0 8px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+h2{font-size:clamp(30px,5vw,42px)}
+.sec-head .note{color:var(--dim);font-size:14px}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.filters button{font:inherit;font-size:14px;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 15px;cursor:pointer;transition:all .15s}
+.filters button:hover{border-color:var(--gold);color:var(--text)}
+.filters button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#22170f}
+.filters button small{opacity:.75;font-weight:500;margin-left:4px}
+
+/* Dishes */
+.group{margin-bottom:34px}
+.group h3{font-size:26px;color:var(--gold2);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.group h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.dish .ph{position:relative;aspect-ratio:4/3;background:#2c201a}
+.dish .ph img{width:100%;height:100%;object-fit:cover}
+.dish .ph.pos-shuba img{object-position:88% 30%}
+.dish .tag{position:absolute;left:12px;top:12px;background:rgba(23,17,14,.78);color:var(--gold2);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid rgba(217,178,106,.35)}
+.dish .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.dish h4{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;line-height:1.12}
+.dish .ing{margin:0;color:var(--muted);font-size:14.5px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+.meta div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.meta dt{color:var(--dim);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em}
+.meta dd{margin:2px 0 0;font-weight:600;font-size:14.5px}
+.tip{margin:0;font-size:14px;color:#e6d6c3;border-left:2px solid var(--gold);padding-left:10px}
+.hidden{display:none!important}
+
+/* Shopping */
+.shop-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:16px}
+.counter{font-weight:700;font-size:17px}
+.counter b{color:var(--gold2)}
+.bar{flex:1 1 160px;height:8px;background:#352720;border-radius:999px;overflow:hidden;min-width:120px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .25s}
+.reset{font:inherit;font-size:13.5px;font-weight:600;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
+.reset:hover{color:var(--text);border-color:var(--gold)}
+.shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;align-items:start}
+.dept{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 6px 8px}
+.dept h3{font-size:22px;padding:10px 12px 6px;color:var(--gold2);display:flex;justify-content:space-between;align-items:baseline}
+.dept h3 span{font-family:Manrope,sans-serif;font-size:13px;color:var(--dim);font-weight:600}
+.item{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.item:hover{background:rgba(255,255,255,.03)}
+.item input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;border:1.5px solid #6b5647;border-radius:7px;background:var(--bg2);cursor:pointer;display:grid;place-content:center;margin:0}
+.item input::after{content:"";width:11px;height:6px;border-left:2.5px solid #22170f;border-bottom:2.5px solid #22170f;transform:rotate(-45deg) scale(0) translate(1px,-1px);transition:transform .12s}
+.item input:checked{background:var(--gold);border-color:var(--gold)}
+.item input:checked::after{transform:rotate(-45deg) scale(1) translate(1px,-1px)}
+.item input:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.item .name{flex:1;font-size:15px}
+.item .qty{color:var(--gold2);font-weight:600;font-size:14.5px;white-space:nowrap}
+.item.done .name{color:var(--dim);text-decoration:line-through}
+.item.done .qty{color:var(--dim)}
+.shop-note{color:var(--dim);font-size:13.5px;margin:12px 2px 0}
+
+/* Timing */
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px}
+.day h3{font-size:26px;color:var(--gold2);margin-bottom:12px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0}
+.tl time{color:var(--gold);font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.tl b{display:block;font-weight:600;font-size:15px}
+.tl span{color:var(--muted);font-size:14px}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text-align:center;color:var(--dim);font-size:14px}
+@media (max-width:420px){
+  .wrap{width:calc(100% - 24px)}
+  .tl li{grid-template-columns:56px 1fr}
+}
+@media print{
+  .nav,.filters,.reset{display:none}
+  body{background:#fff;color:#000}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="images/hero.jpg" alt="Накрытый новогодний стол: утка, салаты, тарталетки с икрой, сырная тарелка, свечи и хвоя" fetchpriority="high" width="1280" height="720">
+  <div class="wrap">
+    <span class="eyebrow">31 декабря · праздничный ужин</span>
+    <h1>Новогоднее меню<br>на 6 взрослых</h1>
+    <p>Холодные закуски, три салата, утка с апельсинами и розмариновым картофелем, мандариновый чизкейк и напитки. Порции рассчитаны так, чтобы стол был богатым, но без лишней еды.</p>
+    <div class="facts">
+      <span>6 взрослых</span>
+      <span>11 позиций</span>
+      <span>Список покупок</span>
+      <span>Тайминг на 30–31 декабря</span>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Разделы">
+  <div class="wrap">
+    <a href="#menu">Меню</a>
+    <a href="#shopping">Список покупок</a>
+    <a href="#timing">Тайминг</a>
+  </div>
+</nav>
+
+<main>
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head"><h2>Меню</h2><span class="note">Выход указан на 6 персон</span></div>
+    <div class="filters" role="group" aria-label="Фильтр меню">
+      <button type="button" data-f="all" aria-pressed="true">Всё меню</button>
+      <button type="button" data-f="app" aria-pressed="false">Закуски <small>3</small></button>
+      <button type="button" data-f="salad" aria-pressed="false">Салаты <small>3</small></button>
+      <button type="button" data-f="hot" aria-pressed="false">Горячее <small>2</small></button>
+      <button type="button" data-f="sweet" aria-pressed="false">Десерт и напитки <small>3</small></button>
+    </div>
+
+    <div class="group" data-cat="app">
+      <h3>Холодные закуски</h3>
+      <div class="grid">
+        <article class="dish">
+          <div class="ph"><img src="images/appetizers.jpg" alt="Тарталетки с красной икрой, рулетики из лосося и сырная тарелка" loading="lazy" width="1100" height="825"><span class="tag">Закуска</span></div>
+          <div class="body">
+            <h4>Тарталетки с красной икрой</h4>
+            <p class="ing">Песочные тарталетки, сливочный сыр, красная икра, укроп.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>18 шт · ≈ 550 г</dd></div><div><dt>Время</dt><dd>20 минут</dd></div></dl>
+            <p class="tip">Наполнять за 30–40 минут до подачи, иначе тарталетки размокнут.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/appetizers.jpg" alt="Рулетики из слабосолёного лосося с укропом и лимоном" loading="lazy" width="1100" height="825"><span class="tag">Закуска</span></div>
+          <div class="body">
+            <h4>Рулетики из слабосолёного лосося</h4>
+            <p class="ing">Слабосолёный лосось, сливочный сыр с укропом и цедрой лимона, лимон.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>18 рулетиков · ≈ 500 г</dd></div><div><dt>Время</dt><dd>25 минут</dd></div></dl>
+            <p class="tip">Свернуть заранее и убрать в холодильник, нарезать перед подачей.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/appetizers.jpg" alt="Сырная тарелка с бри, дорблю, прошутто, виноградом и оливками" loading="lazy" width="1100" height="825"><span class="tag">Закуска</span></div>
+          <div class="body">
+            <h4>Сырно-мясная антипасти-тарелка</h4>
+            <p class="ing">Бри, дорблю, выдержанный сыр, прошутто и сырокопчёная колбаса, виноград, оливки, грецкие орехи, мёд.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,2 кг</dd></div><div><dt>Время</dt><dd>15 минут</dd></div></dl>
+            <p class="tip">Достать сыр из холодильника за 30 минут до подачи.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="group" data-cat="salad">
+      <h3>Салаты</h3>
+      <div class="grid">
+        <article class="dish">
+          <div class="ph"><img src="images/olivier.jpg" alt="Салат Оливье в форме кольца, сверху красная икра, укроп и яйцо" loading="lazy" width="1100" height="825"><span class="tag">Салат</span></div>
+          <div class="body">
+            <h4>Оливье с запечённой курицей</h4>
+            <p class="ing">Запечённое куриное филе, картофель, морковь, яйца, солёные огурцы, зелёный горошек, майонез.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,5 кг</dd></div><div><dt>Время</dt><dd>1 ч 10 мин</dd></div></dl>
+            <p class="tip">Подать в кольце, сверху — ложка икры и укроп.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/shuba.jpg" alt="Сельдь под шубой слоями, сверху свёкла, яйцо и зелёный лук" loading="lazy" width="1100" height="825"><span class="tag">Салат</span></div>
+          <div class="body">
+            <h4>Сельдь под шубой</h4>
+            <p class="ing">Слабосолёная сельдь, свёкла, картофель, морковь, яйца, лук, майонез, зелёный лук.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,4 кг</dd></div><div><dt>Время</dt><dd>1 ч 20 мин + остывание</dd></div></dl>
+            <p class="tip">Собрать 30 декабря вечером, чтобы слои пропитались.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/salads.jpg" alt="Свежий салат с рукколой, запечённой грушей, мандаринами, страчателлой, орехами и гранатом" loading="lazy" width="1100" height="825"><span class="tag">Салат</span></div>
+          <div class="body">
+            <h4>Руккола с грушей, мандаринами и страчателлой</h4>
+            <p class="ing">Руккола, запечённая груша, мандарины, страчателла, грецкие орехи, зёрна граната, мёд и оливковое масло.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 900 г</dd></div><div><dt>Время</dt><dd>30 минут</dd></div></dl>
+            <p class="tip">Заправить прямо перед подачей — лёгкий баланс к майонезным салатам.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="group" data-cat="hot">
+      <h3>Горячее и гарнир</h3>
+      <div class="grid">
+        <article class="dish">
+          <div class="ph"><img src="images/duck.jpg" alt="Румяная запечённая утка с апельсинами и картофелем" loading="lazy" width="1100" height="825"><span class="tag">Главное блюдо</span></div>
+          <div class="body">
+            <h4>Утка, запечённая с апельсинами и яблоками</h4>
+            <p class="ing">Утка, апельсины, кислые яблоки, мёд, соевый соус, чеснок, розмарин, тимьян.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>утка 2,4–2,6 кг</dd></div><div><dt>Время</dt><dd>≈ 2 ч 30 мин</dd></div></dl>
+            <p class="tip">Дать «отдохнуть» 15 минут под фольгой, подать с кружками апельсина.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/duck.jpg" alt="Запечённый беби-картофель с розмарином и чесноком рядом с уткой" loading="lazy" width="1100" height="825"><span class="tag">Гарнир</span></div>
+          <div class="body">
+            <h4>Беби-картофель с розмарином и чесноком</h4>
+            <p class="ing">Молодой картофель, оливковое масло, чеснок, розмарин, соль, перец.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,1 кг</dd></div><div><dt>Время</dt><dd>50 минут</dd></div></dl>
+            <p class="tip">Запекать на противне под уткой или рядом — жир сделает картофель румяным.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="group" data-cat="sweet">
+      <h3>Десерт и фрукты</h3>
+      <div class="grid">
+        <article class="dish">
+          <div class="ph"><img src="images/dessert.jpg" alt="Мандариновый чизкейк с дольками мандарина, розмарином и клюквой" loading="lazy" width="1100" height="825"><span class="tag">Десерт</span></div>
+          <div class="body">
+            <h4>Мандариновый чизкейк без выпечки</h4>
+            <p class="ing">Песочное печенье, сливочное масло, сливочный сыр, сливки, сахарная пудра, желатин, мандариновый сок и цедра.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>форма 22 см · 8 кусков</dd></div><div><dt>Время</dt><dd>40 мин + 4 ч в холоде</dd></div></dl>
+            <p class="tip">Сделать 30 декабря; украсить мандаринами и розмарином перед подачей.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/dessert.jpg" alt="Свежие мандарины рядом с чизкейком" loading="lazy" width="1100" height="825"><span class="tag">Фрукты</span></div>
+          <div class="body">
+            <h4>Мандарины и фруктовая тарелка</h4>
+            <p class="ing">Мандарины, виноград (из антипасти), гранат.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>мандарины 1,5 кг</dd></div><div><dt>Время</dt><dd>5 минут</dd></div></dl>
+            <p class="tip">Выложить в вазу в центре стола.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="group" data-cat="sweet">
+      <h3>Напитки</h3>
+      <div class="grid">
+        <article class="dish">
+          <div class="ph"><img src="images/drinks.jpg" alt="Бокалы игристого и горячий пряный мандариновый пунш с апельсином и корицей" loading="lazy" width="1100" height="825"><span class="tag">Напитки</span></div>
+          <div class="body">
+            <h4>Игристое, вино и вода</h4>
+            <p class="ing">Игристое к ужину и бою курантов, сухое белое или красное вино по желанию, вода с газом и без.</p>
+            <dl class="meta"><div><dt>Расчёт</dt><dd>игристое 3 бут. · вино 2 бут.</dd></div><div><dt>Вода</dt><dd>3 л</dd></div></dl>
+            <p class="tip">Игристое охладить до 6–8 °C; если пьют только его — взять 4–5 бутылок.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/drinks.jpg" alt="Пряный мандариновый пунш с апельсином, корицей и бадьяном" loading="lazy" width="1100" height="825"><span class="tag">Безалкогольное</span></div>
+          <div class="body">
+            <h4>Пряный мандариновый пунш</h4>
+            <p class="ing">Мандариновый и апельсиновый сок, яблочный сок, корица, бадьян, гвоздика, мёд, дольки апельсина.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 2 л</dd></div><div><dt>Время</dt><dd>25 минут</dd></div></dl>
+            <p class="tip">Подавать тёплым, не доводя до кипения; держать в термосе.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shopping">
+  <div class="wrap">
+    <div class="sec-head"><h2>Список покупок</h2><span class="note">На 6 взрослых</span></div>
+    <div class="shop-top">
+      <div class="counter" id="counter" aria-live="polite">Куплено <b>0</b> из <b id="total">0</b></div>
+      <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+      <button type="button" class="reset" id="reset">Сбросить отметки</button>
+    </div>
+    <div class="shop" id="shop"></div>
+    <p class="shop-note">Отметки сохраняются в этом браузере — список можно закрыть и открыть позже. Перед покупкой проверьте, что уже есть дома: соль, перец, специи, масло.</p>
+  </div>
+</section>
+
+<section id="timing">
+  <div class="wrap">
+    <div class="sec-head"><h2>Тайминг подготовки</h2></div>
+    <div class="days">
+      <div class="day">
+        <h3>30 декабря</h3>
+        <ul class="tl">
+          <li><time>День</time><div><b>Закупка по списку</b><span>Утку, рыбу и сыры лучше брать в этот день.</span></div></li>
+          <li><time>Вечер</time><div><b>Отварить овощи и яйца</b><span>Для Оливье и шубы: картофель, морковь, свёкла, яйца. Остудить и убрать в холодильник.</span></div></li>
+          <li><time>Вечер</time><div><b>Запечь куриное филе</b><span>Для Оливье, 25–30 минут при 190 °C.</span></div></li>
+          <li><time>Вечер</time><div><b>Собрать сельдь под шубой</b><span>Накрыть и оставить в холодильнике на ночь.</span></div></li>
+          <li><time>Вечер</time><div><b>Приготовить мандариновый чизкейк</b><span>Оставить застывать в холодильнике на 4 часа или на ночь.</span></div></li>
+          <li><time>Вечер</time><div><b>Замариновать утку</b><span>Натереть солью, перцем и специями, убрать в холодильник.</span></div></li>
+        </ul>
+      </div>
+      <div class="day">
+        <h3>31 декабря</h3>
+        <ul class="tl">
+          <li><time>12:00</time><div><b>Нарезать ингредиенты для Оливье</b><span>Не заправлять, хранить в холодильнике.</span></div></li>
+          <li><time>13:00</time><div><b>Свернуть рулетики из лосося</b><span>Завернуть в плёнку и убрать в холод.</span></div></li>
+          <li><time>14:00</time><div><b>Запечь груши для свежего салата</b><span>20 минут при 190 °C, остудить.</span></div></li>
+          <li><time>16:30</time><div><b>Поставить утку в духовку</b><span>200 °C первые 20 минут, затем 170 °C около 1 ч 40 мин.</span></div></li>
+          <li><time>17:30</time><div><b>Отварить беби-картофель 10 минут</b><span>Слить, обсушить, перемешать с маслом, чесноком и розмарином.</span></div></li>
+          <li><time>18:00</time><div><b>Заправить Оливье</b><span>Выложить в кольцо, украсить икрой.</span></div></li>
+          <li><time>18:15</time><div><b>Картофель в духовку</b><span>На 40 минут, 200 °C.</span></div></li>
+          <li><time>18:30</time><div><b>Наполнить тарталетки</b><span>Сливочный сыр и икра сверху.</span></div></li>
+          <li><time>19:00</time><div><b>Утка готова</b><span>Смазать глазурью, дать отдохнуть 15 минут под фольгой.</span></div></li>
+          <li><time>19:15</time><div><b>Сварить пунш</b><span>Держать тёплым. Собрать антипасти-тарелку и нарезать рулетики.</span></div></li>
+          <li><time>20:00</time><div><b>Ужин</b><span>Закуски, салаты, горячее.</span></div></li>
+          <li><time>22:30</time><div><b>Собрать свежий салат</b><span>Заправить перед подачей.</span></div></li>
+          <li><time>00:15</time><div><b>Чизкейк и фрукты</b><span>Украсить мандаринами и розмарином.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">С Новым годом! 🎄</div>
+</footer>
+
+<script>
+(function(){
+  // Фильтр меню
+  var btns = document.querySelectorAll('.filters button');
+  var groups = document.querySelectorAll('.group');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.dataset.f;
+      btns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      groups.forEach(function(g){ g.classList.toggle('hidden', f !== 'all' && g.dataset.cat !== f); });
+    });
+  });
+
+  // Список покупок
+  var DATA = [
+    { dept: "Мясо и рыба", items: [
+      ["Утка целая", "2,4–2,6 кг"],
+      ["Куриное филе", "400 г"],
+      ["Слабосолёный лосось", "350 г"],
+      ["Слабосолёная сельдь, филе", "300 г"],
+      ["Прошутто", "150 г"],
+      ["Сырокопчёная колбаса", "150 г"]
+    ]},
+    { dept: "Овощи и фрукты", items: [
+      ["Картофель", "2 кг"],
+      ["Беби-картофель", "1,2 кг"],
+      ["Морковь", "500 г"],
+      ["Свёкла", "600 г"],
+      ["Лук репчатый", "2 шт"],
+      ["Огурцы солёные", "300 г"],
+      ["Руккола", "120 г"],
+      ["Укроп", "1 пучок"],
+      ["Зелёный лук", "1 пучок"],
+      ["Розмарин свежий", "1 упаковка"],
+      ["Тимьян свежий", "1 упаковка"],
+      ["Чеснок", "2 головки"],
+      ["Лимоны", "2 шт"],
+      ["Апельсины", "5 шт"],
+      ["Мандарины", "2,3 кг"],
+      ["Яблоки кислые", "3 шт"],
+      ["Груши", "3 шт"],
+      ["Виноград", "300 г"],
+      ["Гранат", "1 шт"]
+    ]},
+    { dept: "Сыры и молочка", items: [
+      ["Сливочный сыр", "700 г"],
+      ["Бри или камамбер", "150 г"],
+      ["Дорблю", "120 г"],
+      ["Выдержанный сыр", "150 г"],
+      ["Страчателла", "200 г"],
+      ["Майонез", "400 г"],
+      ["Яйца", "10 шт"],
+      ["Сливки 33%", "200 мл"],
+      ["Сливочное масло", "80 г"]
+    ]},
+    { dept: "Бакалея", items: [
+      ["Тарталетки", "18 шт"],
+      ["Красная икра", "120 г"],
+      ["Зелёный горошек консервированный", "1 банка, 400 г"],
+      ["Оливки", "150 г"],
+      ["Грецкие орехи", "100 г"],
+      ["Мёд", "150 г"],
+      ["Песочное печенье", "200 г"],
+      ["Желатин", "15 г"],
+      ["Сахарная пудра", "100 г"],
+      ["Оливковое масло", "1 бутылка"],
+      ["Соевый соус", "1 бутылка"],
+      ["Корица в палочках", "3 шт"],
+      ["Бадьян", "3 звёздочки"],
+      ["Гвоздика", "5 шт"],
+      ["Яблочный сок", "1 л"]
+    ]},
+    { dept: "Напитки", items: [
+      ["Игристое", "3 бут."],
+      ["Белое сухое вино", "1 бут."],
+      ["Красное сухое вино", "1 бут."],
+      ["Вода без газа", "1,5 л"],
+      ["Вода с газом", "1,5 л"]
+    ]}
+  ];
+
+  var KEY = 'ny-menu-2027-shopping';
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { saved = {}; }
+
+  var shop = document.getElementById('shop');
+  var total = 0;
+  DATA.forEach(function(d){
+    var box = document.createElement('div');
+    box.className = 'dept';
+    var h = document.createElement('h3');
+    h.innerHTML = '';
+    h.appendChild(document.createTextNode(d.dept));
+    var cnt = document.createElement('span');
+    cnt.className = 'dept-count';
+    h.appendChild(cnt);
+    box.appendChild(h);
+    d.items.forEach(function(it){
+      total++;
+      var id = d.dept + '|' + it[0];
+      var lab = document.createElement('label');
+      lab.className = 'item';
+      var cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = !!saved[id];
+      cb.dataset.id = id;
+      var name = document.createElement('span');
+      name.className = 'name';
+      name.textContent = it[0];
+      var qty = document.createElement('span');
+      qty.className = 'qty';
+      qty.textContent = it[1];
+      lab.appendChild(cb); lab.appendChild(name); lab.appendChild(qty);
+      if (cb.checked) lab.classList.add('done');
+      cb.addEventListener('change', function(){
+        lab.classList.toggle('done', cb.checked);
+        if (cb.checked) saved[id] = true; else delete saved[id];
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e) {}
+        update();
+      });
+      box.appendChild(lab);
+    });
+    shop.appendChild(box);
+  });
+  document.getElementById('total').textContent = total;
+
+  function update(){
+    var boxes = shop.querySelectorAll('input[type=checkbox]');
+    var done = 0;
+    boxes.forEach(function(c){ if (c.checked) done++; });
+    document.querySelector('#counter b').textContent = done;
+    document.getElementById('bar').style.width = (total ? done / total * 100 : 0) + '%';
+    shop.querySelectorAll('.dept').forEach(function(dep){
+      var all = dep.querySelectorAll('input').length;
+      var d = dep.querySelectorAll('input:checked').length;
+      dep.querySelector('.dept-count').textContent = d + ' / ' + all;
+    });
+  }
+  document.getElementById('reset').addEventListener('click', function(){
+    saved = {};
+    try { localStorage.removeItem(KEY); } catch(e) {}
+    shop.querySelectorAll('input[type=checkbox]').forEach(function(c){ c.checked = false; c.closest('.item').classList.remove('done'); });
+    update();
+  });
+  update();
+})();
+</script>
+</body>
+</html>
