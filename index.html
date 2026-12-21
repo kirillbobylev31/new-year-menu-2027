@@ -117,6 +117,74 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
   .wrap{width:calc(100% - 24px)}
   .tl li{grid-template-columns:56px 1fr}
 }
+
+/* Cart */
+.cart-box{display:grid;grid-template-columns:1fr minmax(260px,340px);gap:22px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;align-items:start}
+.cart-total{margin-bottom:14px}
+.cart-sum{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(40px,7vw,56px);font-weight:700;color:var(--gold2);line-height:1}
+.cart-pp{color:var(--muted);font-weight:600;margin-top:4px}
+.cart-lines{margin:0 0 14px;display:grid;gap:6px;max-width:420px}
+.cart-lines div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.cart-lines dt{color:var(--muted)}
+.cart-lines dd{margin:0;font-weight:700}
+.cart-lines .sum dt,.cart-lines .sum dd{color:var(--gold2);font-size:18px}
+.cart-note{color:var(--muted);font-size:14.5px;margin:10px 0}
+.cart-note a{color:var(--gold2)}
+.cart-note b{color:var(--text)}
+.btn{display:inline-block;margin:6px 0 4px;background:var(--gold);color:#22170f;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 20px;font-size:15px}
+.btn:hover{background:var(--gold2)}
+.cart-shot{margin:0;text-align:center}
+.cart-shot img{width:100%;max-width:344px;margin:0 auto;border-radius:14px;border:1px solid var(--line)}
+.cart-shot figcaption{color:var(--dim);font-size:13px;margin-top:8px}
+
+/* Shopping links */
+.item{cursor:default}
+.item .info{flex:1;min-width:0}
+.item a.name{display:inline-block;font-size:15px;color:var(--text);text-decoration:underline;text-decoration-color:rgba(217,178,106,.55);text-underline-offset:3px}
+.item a.name:hover{color:var(--gold2)}
+.item .sub{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:3px;align-items:center}
+.item .qty{color:var(--gold2);font-weight:600;font-size:13.5px;white-space:nowrap}
+.item .swap{font-size:12.5px;color:#f0c27a;background:rgba(217,178,106,.12);border:1px solid rgba(217,178,106,.3);border-radius:999px;padding:1px 8px}
+.item .price{flex:none;text-align:right;display:flex;flex-direction:column;line-height:1.2}
+.item .price b{color:var(--gold2);font-size:15.5px;white-space:nowrap}
+.item .price s{color:var(--dim);font-size:12.5px;white-space:nowrap}
+.item.done .info a.name{color:var(--dim)}
+.item input{cursor:pointer}
+.dept-sum{font-family:Manrope,sans-serif;font-size:13px;color:var(--dim);font-weight:600}
+.alcohol{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.alcohol h3{font-size:22px;color:var(--gold2);margin-bottom:4px}
+.alcohol p{margin:0 0 8px;color:var(--muted);font-size:14px}
+.alcohol ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.alcohol li{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:5px 12px;font-size:14px}
+
+/* Recipes */
+.rec-intro{color:var(--muted);margin:0 0 18px;font-size:15px}
+.tl-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-bottom:22px}
+.tl-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.tl-card h3{font-size:22px;color:var(--gold2);margin-bottom:8px}
+.tl-card ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px}
+.tl-card li{margin:4px 0}
+.recipes{display:grid;gap:10px}
+.recipe{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.recipe summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;-webkit-tap-highlight-color:transparent}
+.recipe summary::-webkit-details-marker{display:none}
+.recipe summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-content:center;color:var(--gold2);font-size:20px;line-height:1}
+.recipe[open] summary::after{content:"−"}
+.recipe .r-title{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:700;line-height:1.15;flex:1}
+.recipe .r-time{color:var(--dim);font-size:13px;text-align:right}
+.recipe .r-body{padding:0 16px 16px;border-top:1px solid var(--line)}
+.recipe h4{margin:14px 0 6px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-family:Manrope,sans-serif}
+.recipe ul,.recipe ol{margin:0;padding-left:20px;color:#e6d6c3;font-size:15px}
+.recipe li{margin:4px 0}
+.r-tip{margin:12px 0 0;font-size:14px;color:#e6d6c3;border-left:2px solid var(--gold);padding-left:10px}
+section{scroll-margin-top:56px}
+@media (max-width:760px){
+  .cart-box{grid-template-columns:1fr;padding:18px 14px}
+  .recipe .r-time{display:none}
+}
+@media (max-width:420px){
+  .item{gap:10px;padding:10px 8px}
+}
 @media print{
   .nav,.filters,.reset{display:none}
   body{background:#fff;color:#000}
@@ -143,6 +211,8 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
 <nav class="nav" aria-label="Разделы">
   <div class="wrap">
     <a href="#menu">Меню</a>
+    <a href="#recipes">Рецепты</a>
+    <a href="#cart">Корзина и ссылки</a>
     <a href="#shopping">Список покупок</a>
     <a href="#timing">Тайминг</a>
   </div>
@@ -175,8 +245,8 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
         <article class="dish">
           <div class="ph"><img src="images/salmon.jpg" alt="Рулетики из слабосолёного лосося с сырной начинкой, лимоном и укропом" loading="lazy" width="1100" height="825"><span class="tag">Закуска</span></div>
           <div class="body">
-            <h4>Рулетики из слабосолёного лосося</h4>
-            <p class="ing">Слабосолёный лосось, сливочный сыр с укропом и цедрой лимона, лимон.</p>
+            <h4>Рулетики из форели с творожным сыром</h4>
+            <p class="ing">Слабосолёная форель, сливочный сыр с укропом и цедрой лимона, лимон.</p>
             <dl class="meta"><div><dt>Выход</dt><dd>18 рулетиков · ≈ 500 г</dd></div><div><dt>Время</dt><dd>25 минут</dd></div></dl>
             <p class="tip">Свернуть заранее и убрать в холодильник, нарезать перед подачей.</p>
           </div>
@@ -185,7 +255,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
           <div class="ph"><img src="images/antipasti.jpg" alt="Сырно-мясная антипасти-тарелка: бри, дорблю, прошутто, салями, виноград, оливки, орехи и мёд" loading="lazy" width="1100" height="825"><span class="tag">Закуска</span></div>
           <div class="body">
             <h4>Сырно-мясная антипасти-тарелка</h4>
-            <p class="ing">Бри, дорблю, выдержанный сыр, прошутто и сырокопчёная колбаса, виноград, оливки, грецкие орехи, мёд.</p>
+            <p class="ing">Камамбер, сыр с голубой плесенью MonBlu, пармезан, прошутто и сырокопчёная колбаса, виноград, оливки, грецкие орехи, мёд.</p>
             <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,2 кг</dd></div><div><dt>Время</dt><dd>15 минут</dd></div></dl>
             <p class="tip">Достать сыр из холодильника за 30 минут до подачи.</p>
           </div>
@@ -217,8 +287,8 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
         <article class="dish">
           <div class="ph"><img src="images/salads.jpg" alt="Свежий салат с рукколой, запечённой грушей, мандаринами, страчателлой, орехами и гранатом" loading="lazy" width="1100" height="825"><span class="tag">Салат</span></div>
           <div class="body">
-            <h4>Руккола с грушей, мандаринами и страчателлой</h4>
-            <p class="ing">Руккола, запечённая груша, мандарины, страчателла, грецкие орехи, зёрна граната, мёд и оливковое масло.</p>
+            <h4>Руккола с грушей, мандаринами и бурратой</h4>
+            <p class="ing">Руккола, запечённая груша, мандарины, буррата, грецкие орехи, зёрна граната, мёд и оливковое масло.</p>
             <dl class="meta"><div><dt>Выход</dt><dd>≈ 900 г</dd></div><div><dt>Время</dt><dd>30 минут</dd></div></dl>
             <p class="tip">Заправить прямо перед подачей — лёгкий баланс к майонезным салатам.</p>
           </div>
@@ -233,16 +303,16 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
           <div class="ph"><img src="images/duck.jpg" alt="Румяная запечённая утка с апельсинами и картофелем" loading="lazy" width="1100" height="825"><span class="tag">Главное блюдо</span></div>
           <div class="body">
             <h4>Утка, запечённая с апельсинами и яблоками</h4>
-            <p class="ing">Утка, апельсины, кислые яблоки, мёд, соевый соус, чеснок, розмарин, тимьян.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>утка 2,4–2,6 кг</dd></div><div><dt>Время</dt><dd>≈ 2 ч 30 мин</dd></div></dl>
+            <p class="ing">Утка, апельсины, кислые яблоки, мёд, соевый соус, чеснок, сушёные розмарин и тимьян.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>утёнок 2 кг</dd></div><div><dt>Время</dt><dd>≈ 2 ч 30 мин</dd></div></dl>
             <p class="tip">Дать «отдохнуть» 15 минут под фольгой, подать с кружками апельсина.</p>
           </div>
         </article>
         <article class="dish">
           <div class="ph"><img src="images/potatoes.jpg" alt="Золотистый запечённый беби-картофель с розмарином и чесноком" loading="lazy" width="1100" height="825"><span class="tag">Гарнир</span></div>
           <div class="body">
-            <h4>Беби-картофель с розмарином и чесноком</h4>
-            <p class="ing">Молодой картофель, оливковое масло, чеснок, розмарин, соль, перец.</p>
+            <h4>Запечённый белый картофель с розмарином и чесноком</h4>
+            <p class="ing">Белый мытый картофель, оливковое масло, чеснок, розмарин, соль, перец.</p>
             <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,1 кг</dd></div><div><dt>Время</dt><dd>50 минут</dd></div></dl>
             <p class="tip">Запекать на противне под уткой или рядом — жир сделает картофель румяным.</p>
           </div>
@@ -282,16 +352,288 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
   </div>
 </section>
 
+<section id="recipes">
+  <div class="wrap">
+    <div class="sec-head"><h2>Пошаговые рецепты и таймлайн</h2><span class="note">Пропорции — под купленную корзину</span></div>
+    <p class="rec-intro">Нажмите на блюдо, чтобы раскрыть рецепт. Все количества взяты из собранной корзины Супер Ленты, включая замены: буррату вместо страчателлы, белый мытый картофель вместо беби-картофеля и сушёные розмарин и тимьян Kotanyi.</p>
+
+    <div class="tl-cards">
+      <div class="tl-card">
+        <h3>30 декабря, вечером</h3>
+        <ul>
+          <li>Отварить в мундире картофель (≈ 1,6 кг из 2 кг), морковь 500 г, свёклу 600 г и 10 яиц. Остудить, убрать в холодильник.</li>
+          <li>Запечь куриную грудку 0,5 кг для Оливье: 25–30 минут при 190 °C.</li>
+          <li>Натереть утёнка солью, перцем, сушёным тимьяном и розмарином. Оставить в холодильнике без крышки.</li>
+          <li>Собрать сельдь под шубой, накрыть и оставить на ночь.</li>
+        </ul>
+      </div>
+      <div class="tl-card">
+        <h3>Утро 31 декабря</h3>
+        <ul>
+          <li>Нарезать ингредиенты для Оливье, не заправлять, хранить в холодильнике.</li>
+          <li>Свернуть рулетики из форели, завернуть в плёнку и убрать в холод.</li>
+          <li>Запечь груши для салата с рукколой: 20 минут при 190 °C, остудить.</li>
+          <li>Сделать медово-соевую глазурь для утки.</li>
+        </ul>
+      </div>
+      <div class="tl-card">
+        <h3>За 3 часа до стола</h3>
+        <ul>
+          <li>Поставить утку в духовку на 180 °C примерно на 1 ч 40 мин — 2 ч.</li>
+          <li>Подготовить белый картофель: нарезать дольками и отварить 8–10 минут.</li>
+          <li>Заправить Оливье, выложить, украсить икрой.</li>
+          <li>Поставить картофель запекаться на 200 °C на 35–40 минут.</li>
+          <li>Выложить сыры, прошутто и колбасу на антипасти-тарелку.</li>
+        </ul>
+      </div>
+      <div class="tl-card">
+        <h3>За 15 минут до подачи</h3>
+        <ul>
+          <li>Наполнить тарталетки творожным сыром и икрой.</li>
+          <li>Нарезать рулетики из форели.</li>
+          <li>Достать утку, дать отдохнуть 15 минут под фольгой, нарезать.</li>
+          <li>Заправить салат с рукколой, грушей, мандаринами и бурратой.</li>
+          <li>Охладить игристое (покупается отдельно).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="recipes">
+      <details class="recipe">
+        <summary><span class="r-title">Тарталетки с красной икрой</span><span class="r-time">20 минут · 24 шт.</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Тарталетки «Выбор Семьи» — 24 шт. (в упаковке 30, 6 запасных)</li>
+            <li>Сыр творожный Hochland — ≈ 100 г (остальное — в рулетики)</li>
+            <li>Икра лососёвая «Камчатское море» — ≈ 55 г (остальное — украсить Оливье)</li>
+            <li>Укроп — несколько веточек</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Размять творожный сыр вилкой, добавить мелко нарезанный укроп.</li>
+            <li>Переложить сыр в кондитерский мешок или плотный пакет со срезанным уголком.</li>
+            <li>За 30–40 минут до подачи выдавить в каждую тарталетку примерно по чайной ложке сыра.</li>
+            <li>Сверху положить по ½ чайной ложки икры, украсить веточкой укропа.</li>
+          </ol>
+          <p class="r-tip">Не наполнять заранее: тарталетки размокают.</p>
+        </div>
+      </details>
+
+      <details class="recipe">
+        <summary><span class="r-title">Рулетики из форели с творожным сыром</span><span class="r-time">25 минут · 12–14 шт.</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Форель Лента слабосолёная, филе-кусок — 200 г</li>
+            <li>Сыр творожный Hochland — ≈ 120 г</li>
+            <li>Укроп — ½ пучка</li>
+            <li>Лимон — ½ шт. (цедра и несколько долек для подачи)</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Смешать творожный сыр с мелко нарезанным укропом и цедрой лимона.</li>
+            <li>Нарезать форель тонкими ломтиками вдоль.</li>
+            <li>На каждый ломтик положить полоску сыра и свернуть рулетиком.</li>
+            <li>Завернуть в плёнку и убрать в холодильник минимум на 1 час.</li>
+            <li>Перед подачей нарезать рулетики поперёк, выложить с дольками лимона.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="recipe">
+        <summary><span class="r-title">Сырно-мясная антипасти-тарелка</span><span class="r-time">15 минут</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Сыр Лента Fresh Камамбер — 125 г</li>
+            <li>Сыр MonBlu с голубой плесенью — 100 г (вместо дорблю)</li>
+            <li>Сыр Сыробогатов Пармезан — 180 г</li>
+            <li>Прошутто Cortador — 2 × 80 г</li>
+            <li>Колбаса Черкизово Сервелетти — 2 × 85 г</li>
+            <li>Виноград Шайн Мускат — ≈ 250 г (остальное — на фруктовую тарелку)</li>
+            <li>Оливки без косточки — 280 г</li>
+            <li>Грецкий орех — ≈ 60 г</li>
+            <li>Мёд «Майский» — 2–3 ст. л.</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Достать сыры и мясную нарезку из холодильника за 30 минут до подачи.</li>
+            <li>Камамбер нарезать дольками, MonBlu — кубиками, пармезан наломать крупными кусками.</li>
+            <li>Прошутто свернуть свободными складками, колбасу разложить веером.</li>
+            <li>Добавить виноград, оливки и орехи, мёд подать в маленькой пиале.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="recipe">
+        <summary><span class="r-title">Оливье с запечённой куриной грудкой</span><span class="r-time">1 ч 10 мин · ≈ 1,5 кг</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Филе грудки куриное Лента Fresh — 0,5 кг</li>
+            <li>Картофель — ≈ 700 г</li>
+            <li>Морковь — ≈ 250 г</li>
+            <li>Яйца — 5 шт.</li>
+            <li>Огурцы солёные «Традиции вкуса» — 300 г</li>
+            <li>Горошек Globus — 400 г</li>
+            <li>Майонез Слобода — ≈ 200 г</li>
+            <li>Икра — ≈ 20 г и укроп для украшения</li>
+            <li>Соль, перец, немного оливкового масла</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Грудку посолить, поперчить, смазать маслом и запечь при 190 °C 25–30 минут. Остудить.</li>
+            <li>Картофель, морковь и яйца отварить, остудить и очистить.</li>
+            <li>Всё нарезать кубиком примерно 1 см, огурцы слегка отжать.</li>
+            <li>Добавить горошек без жидкости, посолить, заправить майонезом и перемешать.</li>
+            <li>Выложить в кольцо, сверху — икру и укроп.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="recipe">
+        <summary><span class="r-title">Сельдь под шубой</span><span class="r-time">1 ч 20 мин + ночь в холодильнике · ≈ 1,4 кг</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Сельдь «Русское море» филе — 230 г</li>
+            <li>Свёкла — 600 г</li>
+            <li>Картофель — ≈ 700 г</li>
+            <li>Морковь — ≈ 250 г</li>
+            <li>Яйца — 4 шт.</li>
+            <li>Лук репчатый — 1 шт. (≈ 100–150 г)</li>
+            <li>Майонез Слобода — ≈ 200 г</li>
+            <li>Зелёный лук — для украшения</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Свёклу, картофель, морковь и яйца отварить, остудить и очистить.</li>
+            <li>Сельдь и лук нарезать мелким кубиком, овощи и яйца натереть на крупной тёрке.</li>
+            <li>Выложить слоями, промазывая каждый майонезом: картофель → сельдь с луком → морковь → яйца → свёкла.</li>
+            <li>Накрыть и убрать в холодильник на ночь.</li>
+            <li>Перед подачей посыпать зелёным луком.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="recipe">
+        <summary><span class="r-title">Салат с рукколой, грушей, мандаринами и бурратой</span><span class="r-time">30 минут</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Салат Рукола — 75 г</li>
+            <li>Груши Пакхам — 0,5 кг (2–3 шт.)</li>
+            <li>Мандарины — 3–4 шт.</li>
+            <li>Сыр Буррата — 2 × 100 г (вместо страчателлы)</li>
+            <li>Грецкий орех — ≈ 60 г</li>
+            <li>Гранат — ½ шт. (зёрна)</li>
+            <li>Мёд — 1 ст. л., оливковое масло — 3 ст. л., лимон — ½ шт., соль, перец</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Груши разрезать на четвертинки, сбрызнуть маслом и запечь при 190 °C 20 минут. Остудить.</li>
+            <li>Мандарины очистить и разобрать на дольки.</li>
+            <li>Смешать оливковое масло, мёд, сок лимона, соль и перец.</li>
+            <li>Перед подачей выложить рукколу, груши и мандарины, сверху разорвать буррату.</li>
+            <li>Посыпать орехами и зёрнами граната, полить заправкой.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="recipe">
+        <summary><span class="r-title">Утка с апельсинами и яблоками в медово-соевой глазури</span><span class="r-time">≈ 2 ч 30 мин · духовка 180 °C</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Тушка утёнка Озёрка замороженная — 2 кг (разморозить в холодильнике за сутки)</li>
+            <li>Апельсины — 0,7 кг (2–3 шт.)</li>
+            <li>Яблоки Гренни Смит — 0,7 кг (3–4 шт.)</li>
+            <li>Мёд — 3 ст. л., соевый соус Sen Soy — 3 ст. л.</li>
+            <li>Чеснок — 3–4 зубчика</li>
+            <li>Розмарин и тимьян сушёные Kotanyi — по 1 ч. л.</li>
+            <li>Соль, перец</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Утку обсушить, удалить лишний жир у шеи и гузки, наколоть кожу вилкой, не задевая мясо.</li>
+            <li>Натереть солью, перцем, тимьяном и розмарином. Оставить в холодильнике на ночь.</li>
+            <li>Внутрь положить дольки апельсина, яблок и чеснок. Отверстие скрепить зубочистками.</li>
+            <li>Выложить грудкой вверх на решётку над противнем с водой. Запекать при 180 °C около 1 ч 40 мин — 2 ч, один раз перевернув.</li>
+            <li>Глазурь: смешать мёд, соевый соус и сок половины апельсина.</li>
+            <li>За 20 минут до конца смазать утку глазурью и повторить ещё раз. Готовность — прозрачный сок при проколе бедра.</li>
+            <li>Дать отдохнуть 15 минут под фольгой, нарезать и подать с запечёнными дольками апельсина и яблок.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="recipe">
+        <summary><span class="r-title">Запечённый белый картофель с розмарином и чесноком</span><span class="r-time">55 минут · духовка 200 °C</span></summary>
+        <div class="r-body">
+          <h4>Ингредиенты</h4>
+          <ul>
+            <li>Картофель белый мытый — 1 кг (вместо беби-картофеля)</li>
+            <li>Оливковое масло Filippo Berio — 3–4 ст. л.</li>
+            <li>Чеснок — 4–5 зубчиков</li>
+            <li>Розмарин сушёный Kotanyi — 1–2 ч. л.</li>
+            <li>Соль, перец</li>
+          </ul>
+          <h4>Приготовление</h4>
+          <ol>
+            <li>Картофель нарезать крупными дольками, залить холодной водой и довести до кипения, варить 8–10 минут.</li>
+            <li>Слить воду, встряхнуть кастрюлю с крышкой, чтобы края стали шероховатыми.</li>
+            <li>Перемешать с оливковым маслом, раздавленным чесноком, розмарином, солью и перцем.</li>
+            <li>Выложить на противень в один слой и запекать при 200 °C 35–40 минут, один раз перевернув, до золотистой корочки.</li>
+          </ol>
+          <p class="r-tip">Можно поставить противень под решётку с уткой — стекающий жир сделает картофель румянее.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="cart">
+  <div class="wrap">
+    <div class="sec-head"><h2>Собранная корзина в Супер Ленте</h2><span class="note">Без алкоголя · Яндекс Деливери</span></div>
+    <div class="cart-box">
+      <div class="cart-info">
+        <div class="cart-total">
+          <div class="cart-sum">8 258 ₽</div>
+          <div class="cart-pp">≈ 1 376 ₽ на человека из 6</div>
+        </div>
+        <dl class="cart-lines">
+          <div><dt>42 товара</dt><dd>7 609 ₽</dd></div>
+          <div><dt>Доставка</dt><dd>649 ₽</dd></div>
+          <div class="sum"><dt>Итого</dt><dd>8 258 ₽</dd></div>
+        </dl>
+        <p class="cart-note">В списке корзин Деливери отображается <b>8 347 ₽</b> (+89 ₽ — ориентировочно сервисный сбор, точная сумма видна на шаге оформления). Даже с ним это ≈ 1 391 ₽ на человека — ниже бюджета 1 500–1 700 ₽ на человека.</p>
+        <a class="btn" href="https://market-delivery.yandex.ru/retail/lenta_onlajn" target="_blank" rel="noopener">Открыть Супер Ленту в Деливери</a>
+        <p class="cart-note">Отдельной публичной ссылки «поделиться корзиной» у Деливери нет, поэтому в <a href="#shopping">списке покупок</a> ниже дана прямая ссылка на каждый из 42 товаров. Корзина собрана на аккаунте Кирилла — чтобы повторить её, откройте товары по ссылкам.</p>
+        <p class="cart-note"><b>Замены по наличию:</b> беби-картофель → белый мытый картофель 1 кг; страчателла → буррата 2 × 100 г; дорблю → сыр MonBlu с голубой плесенью 100 г; свежие розмарин и тимьян → сушёные Kotanyi.</p>
+      </div>
+      <figure class="cart-shot">
+        <a href="images/cart-lenta.jpg" target="_blank" rel="noopener"><img src="images/cart-lenta.jpg" alt="Скриншот корзины в Супер Ленте: товары, доставка 649 ₽ и итог 7 609 ₽" loading="lazy" width="344" height="960"></a>
+        <figcaption>Скриншот корзины — нажмите, чтобы открыть в полном размере</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section id="shopping">
   <div class="wrap">
-    <div class="sec-head"><h2>Список покупок</h2><span class="note">На 6 взрослых</span></div>
+    <div class="sec-head"><h2>Список покупок и ссылки на товары</h2><span class="note">42 товара Супер Ленты · 7 609 ₽</span></div>
     <div class="shop-top">
       <div class="counter" id="counter" aria-live="polite">Куплено <b>0</b> из <b id="total">0</b></div>
       <div class="bar" aria-hidden="true"><i id="bar"></i></div>
       <button type="button" class="reset" id="reset">Сбросить отметки</button>
     </div>
     <div class="shop" id="shop"></div>
-    <p class="shop-note">Отметки сохраняются в этом браузере — список можно закрыть и открыть позже. Перед покупкой проверьте, что уже есть дома: соль, перец, специи, масло.</p>
+    <div class="alcohol">
+      <h3>Алкоголь — отдельно</h3>
+      <p>Покупается отдельно и в бюджет корзины не входит.</p>
+      <ul><li>Игристое — 3 бут.</li><li>Белое сухое вино — 1 бут.</li><li>Красное сухое вино — 1 бут.</li></ul>
+    </div>
+    <p class="shop-note">Название товара — ссылка на его страницу в Супер Ленте (откроется в новой вкладке). Отметки сохраняются в этом браузере — список можно закрыть и открыть позже. Перед покупкой проверьте, что уже есть дома: соль, перец, специи, масло.</p>
   </div>
 </section>
 
@@ -313,15 +655,15 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
         <h3>31 декабря</h3>
         <ul class="tl">
           <li><time>12:00</time><div><b>Нарезать ингредиенты для Оливье</b><span>Не заправлять, хранить в холодильнике.</span></div></li>
-          <li><time>13:00</time><div><b>Свернуть рулетики из лосося</b><span>Завернуть в плёнку и убрать в холод.</span></div></li>
+          <li><time>13:00</time><div><b>Свернуть рулетики из форели</b><span>Завернуть в плёнку и убрать в холод.</span></div></li>
           <li><time>14:00</time><div><b>Запечь груши для свежего салата</b><span>20 минут при 190 °C, остудить.</span></div></li>
           <li><time>16:30</time><div><b>Поставить утку в духовку</b><span>200 °C первые 20 минут, затем 170 °C около 1 ч 40 мин.</span></div></li>
-          <li><time>17:30</time><div><b>Отварить беби-картофель 10 минут</b><span>Слить, обсушить, перемешать с маслом, чесноком и розмарином.</span></div></li>
+          <li><time>17:30</time><div><b>Подготовить белый картофель</b><span>Нарезать дольками, отварить 8–10 минут, слить, перемешать с маслом, чесноком и сушёным розмарином.</span></div></li>
           <li><time>18:00</time><div><b>Заправить Оливье</b><span>Выложить в кольцо, украсить икрой.</span></div></li>
           <li><time>18:15</time><div><b>Картофель в духовку</b><span>На 40 минут, 200 °C.</span></div></li>
           <li><time>18:30</time><div><b>Наполнить тарталетки</b><span>Сливочный сыр и икра сверху.</span></div></li>
           <li><time>19:00</time><div><b>Утка готова</b><span>Смазать глазурью, дать отдохнуть 15 минут под фольгой.</span></div></li>
-          <li><time>19:15</time><div><b>Собрать закуски</b><span>Антипасти-тарелка, нарезка рулетиков из лосося, охладить игристое.</span></div></li>
+          <li><time>19:15</time><div><b>Собрать закуски</b><span>Антипасти-тарелка, нарезка рулетиков из форели, охладить игристое.</span></div></li>
           <li><time>20:00</time><div><b>Ужин</b><span>Закуски, салаты, горячее.</span></div></li>
           <li><time>22:30</time><div><b>Собрать свежий салат</b><span>Заправить перед подачей.</span></div></li>
           <li><time>00:15</time><div><b>Фрукты к столу</b><span>Мандарины, виноград и гранат в вазе.</span></div></li>
@@ -349,66 +691,68 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
     });
   });
 
-  // Список покупок
+  // Список покупок: собранная корзина Супер Ленты (42 товара)
+  // [название, количество, цена, старая цена или null, id товара, пометка о замене или '']
   var DATA = [
     { dept: "Мясо и рыба", items: [
-      ["Утка целая", "2,4–2,6 кг"],
-      ["Куриное филе", "400 г"],
-      ["Слабосолёный лосось", "350 г"],
-      ["Слабосолёная сельдь, филе", "300 г"],
-      ["Прошутто", "150 г"],
-      ["Сырокопчёная колбаса", "150 г"]
+      ["Тушка утёнка Озёрка замороженная, вес", "2 кг", 800, 920, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=98b72a14-603b-4e97-bc87-ea4613ead490", ""],
+      ["Филе грудки куриное Лента Fresh, вес", "0,5 кг", 255, 290, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=24bb0b7a-8bea-4a85-81c4-464b731cee53", ""],
+      ["Форель Лента слабосолёная, филе-кусок, 200 г", "1 шт", 360, 550, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2b570f23-e241-4dc4-8a08-8200cb7d0e3a", ""],
+      ["Сельдь атлантическая Бочковая «Русское море», филе, 230 г", "1 шт", 160, 190, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=5042b8f3-01b2-4c24-9407-8ab0a9be6785", ""],
+      ["Прошутто Cortador, 80 г", "2 шт", 320, 500, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=4010fb1b-5592-4757-808e-4cea1f088053", ""],
+      ["Колбаса Черкизово Сервелетти, 85 г", "2 шт", 260, 360, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2afb9537-a6af-446e-af8c-c25eda4b6f90", ""]
     ]},
-    { dept: "Овощи и фрукты", items: [
-      ["Картофель", "2 кг"],
-      ["Беби-картофель", "1,2 кг"],
-      ["Морковь", "500 г"],
-      ["Свёкла", "600 г"],
-      ["Лук репчатый", "2 шт"],
-      ["Огурцы солёные", "300 г"],
-      ["Руккола", "120 г"],
-      ["Укроп", "1 пучок"],
-      ["Зелёный лук", "1 пучок"],
-      ["Розмарин свежий", "1 упаковка"],
-      ["Тимьян свежий", "1 упаковка"],
-      ["Чеснок", "2 головки"],
-      ["Лимоны", "2 шт"],
-      ["Апельсины", "3 шт"],
-      ["Мандарины", "1,8 кг"],
-      ["Яблоки кислые", "3 шт"],
-      ["Груши", "3 шт"],
-      ["Виноград", "300 г"],
-      ["Гранат", "1 шт"]
+    { dept: "Овощи и зелень", items: [
+      ["Картофель, вес", "2 кг", 80, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=75184014-61c3-4669-9c18-91afe964958c", ""],
+      ["Картофель белый мытый, весовой", "1 кг", 60, 70, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=e7d2fedd-0d35-4177-a175-a8f015b432b9", "Замена: вместо беби-картофеля"],
+      ["Морковь, вес", "0,5 кг", 17, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=ae822ee9-cbe7-441e-ae6a-d30338e17815", ""],
+      ["Свёкла фасованная, 600 г", "1 шт", 70, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d469d2dd-bc44-490b-b4ca-c84f68709b13", ""],
+      ["Лук репчатый, вес", "0,5 кг", 22, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=07efdd04-8538-4711-b0cf-eea477cf83c6", ""],
+      ["Огурцы солёные «Традиции вкуса», 300 г", "1 шт", 100, 130, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=7ca1b9fe-222f-4f37-9e9b-4598a50160c2", ""],
+      ["Салат Рукола, 75 г", "1 шт", 140, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=a0aa896a-e9f7-4156-884e-64f998746473", ""],
+      ["Укроп Лента свежий, 50 г", "1 шт", 60, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=33c718d0-5f63-41c7-8ad2-9e0f75ff306f", ""],
+      ["Лук зелёный Лента, 100 г", "1 шт", 80, 100, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=a6e86807-8514-453c-a282-d3eb3ebca63b", ""],
+      ["Чеснок, вес", "0,1 кг", 34, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=1b94d538-37c1-4aff-8cc3-f6bcc2e28013", ""],
+      ["Розмарин Kotanyi, 15 г", "1 шт", 60, 130, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=c77fda21-7006-4d50-b696-f81c39e4cd04", "Замена: сушёный вместо свежего"],
+      ["Тимьян Kotanyi, 14 г", "1 шт", 60, 130, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2d835c36-f4d1-43ba-aadf-e0ffeab4ff7e", "Замена: сушёный вместо свежего"]
+    ]},
+    { dept: "Фрукты", items: [
+      ["Мандарины, вес", "1,5 кг", 285, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=28b8999b-bdb1-4cd4-a840-25e113357ca6", ""],
+      ["Виноград Шайн Мускат без косточек, 500 г", "1 шт", 280, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=39251db1-4dd7-4d24-88b7-9d1f7b784cdd", ""],
+      ["Гранаты Лента Fresh, вес", "0,6 кг", 168, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=56326bcb-410b-4170-91f3-ae44ea1de401", ""],
+      ["Лимоны, 2 шт (200 г)", "1 уп.", 130, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=80d64b2a-e5c6-459a-9cb7-756fd9ed0309", ""],
+      ["Груши Пакхам, вес", "0,5 кг", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=a6bbadae-3cf4-4649-b6f7-d8c2453abdd6", ""],
+      ["Апельсины, вес", "0,7 кг", 105, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3839572d-7f29-4f42-aee3-58901f59c409", ""],
+      ["Яблоки Гренни Смит, вес", "0,7 кг", 84, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2d09d78d-9354-4af8-8690-deb0f9cdb30a", ""]
     ]},
     { dept: "Сыры и молочка", items: [
-      ["Сливочный сыр", "300 г"],
-      ["Бри или камамбер", "150 г"],
-      ["Дорблю", "120 г"],
-      ["Выдержанный сыр", "150 г"],
-      ["Страчателла", "200 г"],
-      ["Майонез", "400 г"],
-      ["Яйца", "10 шт"]
+      ["Сыр Буррата Городецкая сыроварня, 100 г", "2 шт", 340, 400, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=57251d0c-600d-4142-9b10-75d638a325cb", "Замена: вместо страчателлы"],
+      ["Сыр Сыробогатов Пармезан, 180 г", "1 шт", 220, 330, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=41e95c0b-2f15-4ad1-a577-ab2b4fca6e15", ""],
+      ["Сыр Лента Fresh Камамбер, 125 г", "1 шт", 210, 260, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=33f97ca6-8c97-4cb2-afff-0fa03e3e1112", ""],
+      ["Сыр MonBlu с голубой плесенью, 100 г", "1 шт", 170, 325, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d8b1bea7-2dc4-4ca5-af85-6e177ff33f0c", "Замена: вместо дорблю"],
+      ["Сыр творожный Hochland, 220 г", "1 шт", 150, 210, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=ac32b72c-9d54-49e9-bd1e-0c47be84d489", ""],
+      ["Майонез Слобода, 400 мл", "1 шт", 100, 120, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=222c3402-32fd-469b-84bc-7ba965975970", ""],
+      ["Яйцо «365 дней» С1, 10 шт", "1 уп.", 85, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=11a8d2d6-2beb-4af9-81a0-5f80b11c011a", ""]
     ]},
     { dept: "Бакалея", items: [
-      ["Тарталетки", "18 шт"],
-      ["Красная икра", "120 г"],
-      ["Зелёный горошек консервированный", "1 банка, 400 г"],
-      ["Оливки", "150 г"],
-      ["Грецкие орехи", "100 г"],
-      ["Мёд", "100 г"],
-      ["Оливковое масло", "1 бутылка"],
-      ["Соевый соус", "1 бутылка"]
+      ["Икра лососёвая «Камчатское море», 75 г", "1 шт", 1000, 1299, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=9898227d-42ef-4d56-925c-23950c951668", ""],
+      ["Масло оливковое Filippo Berio Extra Virgin, 250 мл", "1 шт", 320, 650, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=5c91f745-38ae-4506-bc61-e146effd665d", ""],
+      ["Мёд «Майский», 500 г", "1 шт", 180, 200, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=9caba35d-0ef7-416d-88c8-c2528f57cdbc", ""],
+      ["Орех грецкий очищенный, 60 г", "2 шт", 160, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=220835b2-8f82-4081-adb2-0427eed0bde7", ""],
+      ["Тарталетки «Выбор Семьи», 180 г (30 шт)", "1 уп.", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=39b70e66-1beb-4202-9a60-ba23ff42ba64", ""],
+      ["Оливки «365 дней» без косточки, 280 г", "1 шт", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=8ab20587-c05f-46b1-a30e-7e9c518bdffb", ""],
+      ["Горошек Globus, 400 г", "1 шт", 100, 120, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3f8e3e16-cc8a-4542-be20-7d2ff5aebb26", ""],
+      ["Соус соевый Sen Soy, 250 мл", "1 шт", 90, 130, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=4b211a98-add6-4d43-ab08-78219bedc8a6", ""]
     ]},
-    { dept: "Напитки", items: [
-      ["Игристое", "3 бут."],
-      ["Белое сухое вино", "1 бут."],
-      ["Красное сухое вино", "1 бут."],
-      ["Вода без газа", "1,5 л"],
-      ["Вода с газом", "1,5 л"]
+    { dept: "Вода", items: [
+      ["Вода Святой Источник негазированная, 1,5 л", "1 шт", 67, 75, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=b339eba8-d925-4938-85fa-746d8529ea71", ""],
+      ["Вода Святой Источник газированная, 1,5 л", "1 шт", 67, 75, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=c232b2f8-d2ed-42f0-a10b-36172609dbc2", ""]
     ]}
   ];
 
-  var KEY = 'ny-menu-2027-shopping-v2';
+  function rub(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
+
+  var KEY = 'ny-menu-2027-cart-v3';
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { saved = {}; }
 
@@ -418,7 +762,6 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
     var box = document.createElement('div');
     box.className = 'dept';
     var h = document.createElement('h3');
-    h.innerHTML = '';
     h.appendChild(document.createTextNode(d.dept));
     var cnt = document.createElement('span');
     cnt.className = 'dept-count';
@@ -426,28 +769,56 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
     box.appendChild(h);
     d.items.forEach(function(it){
       total++;
-      var id = d.dept + '|' + it[0];
-      var lab = document.createElement('label');
-      lab.className = 'item';
+      var id = it[4];
+      var row = document.createElement('div');
+      row.className = 'item';
       var cb = document.createElement('input');
       cb.type = 'checkbox';
       cb.checked = !!saved[id];
       cb.dataset.id = id;
-      var name = document.createElement('span');
-      name.className = 'name';
-      name.textContent = it[0];
+      cb.setAttribute('aria-label', 'Куплено: ' + it[0]);
+      
+      var info = document.createElement('div');
+      info.className = 'info';
+      var a = document.createElement('a');
+      a.className = 'name';
+      a.href = id;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = it[0];
+      info.appendChild(a);
+      var sub = document.createElement('div');
+      sub.className = 'sub';
       var qty = document.createElement('span');
       qty.className = 'qty';
       qty.textContent = it[1];
-      lab.appendChild(cb); lab.appendChild(name); lab.appendChild(qty);
-      if (cb.checked) lab.classList.add('done');
+      sub.appendChild(qty);
+      if (it[5]) {
+        var note = document.createElement('span');
+        note.className = 'swap';
+        note.textContent = it[5];
+        sub.appendChild(note);
+      }
+      info.appendChild(sub);
+      var price = document.createElement('div');
+      price.className = 'price';
+      var now = document.createElement('b');
+      now.textContent = rub(it[2]);
+      price.appendChild(now);
+      if (it[3]) {
+        var old = document.createElement('s');
+        old.textContent = rub(it[3]);
+        price.appendChild(old);
+      }
+      row.appendChild(cb); row.appendChild(info); row.appendChild(price);
+      if (cb.checked) row.classList.add('done');
       cb.addEventListener('change', function(){
-        lab.classList.toggle('done', cb.checked);
+        row.classList.toggle('done', cb.checked);
         if (cb.checked) saved[id] = true; else delete saved[id];
         try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e) {}
         update();
       });
-      box.appendChild(lab);
+      box.appendChild(row);
     });
     shop.appendChild(box);
   });
