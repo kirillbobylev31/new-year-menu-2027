@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Новогоднее меню на 6 взрослых</title>
-<meta name="description" content="Новогодний стол на 6 взрослых: закуски, салаты, утка с апельсинами, фрукты, напитки, список покупок и тайминг на 30 и 31 декабря.">
-<meta property="og:title" content="Новогоднее меню на 6 взрослых">
-<meta property="og:description" content="Меню, список покупок и тайминг подготовки к Новому году.">
+<title>Новогоднее меню на 4 взрослых</title>
+<meta name="description" content="Новогодний стол на 4 взрослых: закуски, салаты, утка с апельсинами, фрукты, напитки, три алкогольных коктейля, список покупок и тайминг на 30 и 31 декабря.">
+<meta property="og:title" content="Новогоднее меню на 4 взрослых">
+<meta property="og:description" content="Меню на 4 взрослых, три коктейля, список покупок и тайминг подготовки к Новому году.">
 <meta property="og:image" content="images/hero.jpg">
 <meta name="theme-color" content="#1b1410">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
@@ -189,6 +189,27 @@ section{scroll-margin-top:56px}
   .nav,.filters,.reset{display:none}
   body{background:#fff;color:#000}
 }
+
+/* Cocktails */
+.cock-intro{color:var(--muted);margin:0 0 18px;font-size:15px}
+.cock-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.cock{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.cock .ph{position:relative;aspect-ratio:4/3;background:#2c201a}
+.cock .ph img{width:100%;height:100%;object-fit:cover}
+.cock .tag{position:absolute;left:12px;top:12px;background:rgba(23,17,14,.78);color:var(--gold2);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid rgba(217,178,106,.35)}
+.cock .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px}
+.cock h3{font-size:26px;line-height:1.12}
+.cock .taste{margin:0;color:var(--muted);font-size:14.5px}
+.cock h4{margin:4px 0 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-family:Manrope,sans-serif}
+.cock ul,.cock ol{margin:0;padding-left:20px;color:#e6d6c3;font-size:15px}
+.cock li{margin:3px 0}
+.have{display:inline-block;align-self:flex-start;font-size:12.5px;font-weight:600;color:#d7f0dc;background:rgba(63,107,74,.35);border:1px solid rgba(120,180,130,.45);border-radius:999px;padding:3px 10px}
+.need{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.need-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.need-card h3{font-size:22px;color:var(--gold2);margin-bottom:8px}
+.need-card ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.need-card li{margin:4px 0}
+.need-card.home{border-color:rgba(120,180,130,.45)}
 </style>
 </head>
 <body>
@@ -197,11 +218,11 @@ section{scroll-margin-top:56px}
   <img src="images/hero.jpg" alt="Накрытый новогодний стол: утка, салаты, тарталетки с икрой, сырная тарелка, свечи и хвоя" fetchpriority="high" width="1280" height="720">
   <div class="wrap">
     <span class="eyebrow">31 декабря · праздничный ужин</span>
-    <h1>Новогоднее меню<br>на 6 взрослых</h1>
+    <h1>Новогоднее меню<br>на 4 взрослых</h1>
     <p>Холодные закуски, три салата, утка с апельсинами и розмариновым картофелем, мандарины и напитки. Порции рассчитаны так, чтобы стол был богатым, но без лишней еды.</p>
     <div class="facts">
-      <span>6 взрослых</span>
-      <span>9 позиций</span>
+      <span>4 взрослых</span>
+      <span>9 блюд · 3 коктейля</span>
       <span>Список покупок</span>
       <span>Тайминг на 30–31 декабря</span>
     </div>
@@ -211,6 +232,7 @@ section{scroll-margin-top:56px}
 <nav class="nav" aria-label="Разделы">
   <div class="wrap">
     <a href="#menu">Меню</a>
+    <a href="#cocktails">Коктейли</a>
     <a href="#recipes">Рецепты</a>
     <a href="#cart">Корзина и ссылки</a>
     <a href="#shopping">Список покупок</a>
@@ -221,13 +243,14 @@ section{scroll-margin-top:56px}
 <main>
 <section id="menu">
   <div class="wrap">
-    <div class="sec-head"><h2>Меню</h2><span class="note">Выход указан на 6 персон</span></div>
+    <div class="sec-head"><h2>Меню</h2><span class="note">Выход указан на 4 персон</span></div>
     <div class="filters" role="group" aria-label="Фильтр меню">
       <button type="button" data-f="all" aria-pressed="true">Всё меню</button>
       <button type="button" data-f="app" aria-pressed="false">Закуски <small>3</small></button>
       <button type="button" data-f="salad" aria-pressed="false">Салаты <small>3</small></button>
       <button type="button" data-f="hot" aria-pressed="false">Горячее <small>2</small></button>
       <button type="button" data-f="sweet" aria-pressed="false">Фрукты и напитки <small>2</small></button>
+      <button type="button" data-f="cocktail" aria-pressed="false">Коктейли <small>3</small></button>
     </div>
 
     <div class="group" data-cat="app">
@@ -238,7 +261,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Тарталетки с красной икрой</h4>
             <p class="ing">Песочные тарталетки, сливочный сыр, красная икра, укроп.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>18 шт · ≈ 550 г</dd></div><div><dt>Время</dt><dd>20 минут</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>12 шт · ≈ 370 г</dd></div><div><dt>Время</dt><dd>20 минут</dd></div></dl>
             <p class="tip">Наполнять за 30–40 минут до подачи, иначе тарталетки размокнут.</p>
           </div>
         </article>
@@ -247,7 +270,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Рулетики из форели с творожным сыром</h4>
             <p class="ing">Слабосолёная форель, сливочный сыр с укропом и цедрой лимона, лимон.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>18 рулетиков · ≈ 500 г</dd></div><div><dt>Время</dt><dd>25 минут</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>12 рулетиков · ≈ 340 г</dd></div><div><dt>Время</dt><dd>25 минут</dd></div></dl>
             <p class="tip">Свернуть заранее и убрать в холодильник, нарезать перед подачей.</p>
           </div>
         </article>
@@ -256,7 +279,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Сырно-мясная антипасти-тарелка</h4>
             <p class="ing">Камамбер, сыр с голубой плесенью MonBlu, пармезан, прошутто и сырокопчёная колбаса, виноград, оливки, грецкие орехи, мёд.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,2 кг</dd></div><div><dt>Время</dt><dd>15 минут</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 0,8 кг</dd></div><div><dt>Время</dt><dd>15 минут</dd></div></dl>
             <p class="tip">Достать сыр из холодильника за 30 минут до подачи.</p>
           </div>
         </article>
@@ -271,7 +294,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Оливье с запечённой курицей</h4>
             <p class="ing">Запечённое куриное филе, картофель, морковь, яйца, солёные огурцы, зелёный горошек, майонез.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,5 кг</dd></div><div><dt>Время</dt><dd>1 ч 10 мин</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,0 кг</dd></div><div><dt>Время</dt><dd>1 ч 10 мин</dd></div></dl>
             <p class="tip">Подать в кольце, сверху — ложка икры и укроп.</p>
           </div>
         </article>
@@ -280,7 +303,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Сельдь под шубой</h4>
             <p class="ing">Слабосолёная сельдь, свёкла, картофель, морковь, яйца, лук, майонез, зелёный лук.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,4 кг</dd></div><div><dt>Время</dt><dd>1 ч 20 мин + остывание</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 0,95 кг</dd></div><div><dt>Время</dt><dd>1 ч 20 мин + остывание</dd></div></dl>
             <p class="tip">Собрать 30 декабря вечером, чтобы слои пропитались.</p>
           </div>
         </article>
@@ -289,7 +312,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Руккола с грушей, мандаринами и бурратой</h4>
             <p class="ing">Руккола, запечённая груша, мандарины, буррата, грецкие орехи, зёрна граната, мёд и оливковое масло.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>≈ 900 г</dd></div><div><dt>Время</dt><dd>30 минут</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 600 г</dd></div><div><dt>Время</dt><dd>30 минут</dd></div></dl>
             <p class="tip">Заправить прямо перед подачей — лёгкий баланс к майонезным салатам.</p>
           </div>
         </article>
@@ -304,7 +327,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Утка, запечённая с апельсинами и яблоками</h4>
             <p class="ing">Утка, апельсины, кислые яблоки, мёд, соевый соус, чеснок, сушёные розмарин и тимьян.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>утёнок 2 кг</dd></div><div><dt>Время</dt><dd>≈ 2 ч 30 мин</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>1 утёнок ≈ 2 кг</dd></div><div><dt>Время</dt><dd>≈ 2 ч 30 мин</dd></div></dl>
             <p class="tip">Дать «отдохнуть» 15 минут под фольгой, подать с кружками апельсина.</p>
           </div>
         </article>
@@ -313,8 +336,8 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Запечённый белый картофель с розмарином и чесноком</h4>
             <p class="ing">Белый мытый картофель, оливковое масло, чеснок, розмарин, соль, перец.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>≈ 1,1 кг</dd></div><div><dt>Время</dt><dd>50 минут</dd></div></dl>
-            <p class="tip">Запекать на противне под уткой или рядом — жир сделает картофель румяным.</p>
+            <dl class="meta"><div><dt>Выход</dt><dd>≈ 0,75 кг</dd></div><div><dt>Время</dt><dd>50 минут</dd></div></dl>
+            <p class="tip">На 4 взрослых хватит ≈ 0,7 кг. Запекать на противне под уткой или рядом — жир сделает картофель румяным.</p>
           </div>
         </article>
       </div>
@@ -328,7 +351,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Мандарины и фруктовая тарелка</h4>
             <p class="ing">Мандарины, виноград (из антипасти), гранат.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>мандарины 1,5 кг</dd></div><div><dt>Время</dt><dd>5 минут</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>мандарины 1 кг</dd></div><div><dt>Время</dt><dd>5 минут</dd></div></dl>
             <p class="tip">Выложить в вазу в центре стола.</p>
           </div>
         </article>
@@ -343,10 +366,177 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Игристое, вино и вода</h4>
             <p class="ing">Игристое к ужину и бою курантов, сухое белое или красное вино по желанию, вода с газом и без.</p>
-            <dl class="meta"><div><dt>Расчёт</dt><dd>игристое 3 бут. · вино 2 бут.</dd></div><div><dt>Вода</dt><dd>3 л</dd></div></dl>
-            <p class="tip">Игристое охладить до 6–8 °C; если пьют только его — взять 4–5 бутылок.</p>
+            <dl class="meta"><div><dt>Расчёт</dt><dd>игристое 2 бут. · вино 1 бут.</dd></div><div><dt>Вода</dt><dd>3 л</dd></div></dl>
+            <p class="tip">Игристое охладить до 6–8 °C. Две бутылки — на ужин, куранты и Апероль Шприц; если пьют только игристое, взять 3 бутылки.</p>
           </div>
         </article>
+      </div>
+    </div>
+
+    <div class="group" data-cat="cocktail" id="cocktails-menu">
+      <h3>Коктейли</h3>
+      <div class="grid">
+        <article class="dish">
+          <div class="ph"><img src="images/cocktail-sheridans.jpg" alt="Кофейный коктейль с Sheridan's: тёмный слой, светлая сливочная шапка, лёд и какао" loading="lazy" width="1100" height="825"><span class="tag">На Sheridan's</span></div>
+          <div class="body">
+            <h4>Кофейный Шериданс</h4>
+            <p class="ing">Sheridan's, водка, лёд, щепотка какао по желанию. Sheridan's уже есть дома — докупать не нужно.</p>
+            <dl class="meta"><div><dt>На компанию</dt><dd>2 бокала</dd></div><div><dt>Вкус</dt><dd>кофейно-сливочный</dd></div></dl>
+            <p class="tip">Десертный коктейль средней крепости. Рецепт и расчёт — в разделе «Коктейли».</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/cocktail-aperol.jpg" alt="Апероль Шприц в бокале со льдом и долькой апельсина на праздничном столе" loading="lazy" width="1100" height="825"><span class="tag">Игристый</span></div>
+          <div class="body">
+            <h4>Апероль Шприц</h4>
+            <p class="ing">Aperol, сухое игристое, газированная вода, долька апельсина, лёд.</p>
+            <dl class="meta"><div><dt>На компанию</dt><dd>2 бокала</dd></div><div><dt>Вкус</dt><dd>цитрусовый, лёгкий</dd></div></dl>
+            <p class="tip">Игристое берётся из двух бутылок к ужину, отдельно просекко не покупаем.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <div class="ph"><img src="images/cocktail-gin-tonic.jpg" alt="Новогодний джин-тоник в высоком бокале со льдом, зёрнами граната, лимоном и розмарином" loading="lazy" width="1100" height="825"><span class="tag">Лонг</span></div>
+          <div class="body">
+            <h4>Джин-тоник с гранатом и розмарином</h4>
+            <p class="ing">Джин, тоник, зёрна граната, долька лимона, розмарин, лёд.</p>
+            <dl class="meta"><div><dt>На компанию</dt><dd>2 бокала</dd></div><div><dt>Вкус</dt><dd>свежий, хвойный</dd></div></dl>
+            <p class="tip">Гранат и лимон уже есть в продуктовом списке, розмарин — сушёный из специй к утке.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="cocktails">
+  <div class="wrap">
+    <div class="sec-head"><h2>Коктейли</h2><span class="note">3 коктейля · по 2 бокала каждого на 4 взрослых</span></div>
+    <p class="cock-intro">Расчёт: по 2 порции каждого коктейля, всего 6 бокалов на компанию — примерно по 1–2 коктейля на человека, плюс игристое к ужину и бою курантов. Если захочется повторить, бутылок хватит: водки 0,5 л, Aperol 0,7 л и джина 0,5 л остаётся с запасом. Всё смешивается прямо в бокале, шейкер и барный инвентарь не нужны.</p>
+    <div class="cock-grid">
+      <article class="cock">
+        <div class="ph"><img src="images/cocktail-sheridans.jpg" alt="Кофейный Шериданс: тёмный кофейный слой, светлая сливочная шапка, лёд и какао" loading="lazy" width="1100" height="825"><span class="tag">На основе Sheridan's</span></div>
+        <div class="body">
+          <h3>Кофейный Шериданс</h3>
+          <span class="have">Sheridan's уже есть дома — докупать не нужно</span>
+          <p class="taste">Средняя крепость, примерно 15–18%. Кофейно-сливочный, десертный, мягкий.</p>
+          <h4>На 1 бокал</h4>
+          <ul>
+            <li>20 мл тёмной кофейной части Sheridan's</li>
+            <li>20 мл светлой сливочной части Sheridan's</li>
+            <li>30 мл водки</li>
+            <li>лёд, щепотка какао по желанию</li>
+          </ul>
+          <p class="taste">Пропорция: 2 части Sheridan's и 1,5 части водки.</p>
+          <h4>Как сделать</h4>
+          <ol>
+            <li>Наполнить низкий стакан льдом.</li>
+            <li>Влить 30 мл водки и 20 мл тёмной части Sheridan's, перемешать ложкой.</li>
+            <li>По обратной стороне ложки медленно влить 20 мл светлой части, чтобы она легла сверху.</li>
+            <li>По желанию посыпать щепоткой какао.</li>
+          </ol>
+          <h4>На 2 бокала</h4>
+          <ul>
+            <li>Sheridan's — 80 мл (по 40 мл тёмной и светлой части), уже есть</li>
+            <li>Водка — 60 мл</li>
+            <li>Лёд</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cock">
+        <div class="ph"><img src="images/cocktail-aperol.jpg" alt="Апероль Шприц в бокале со льдом и долькой апельсина" loading="lazy" width="1100" height="825"><span class="tag">Праздничный игристый</span></div>
+        <div class="body">
+          <h3>Апероль Шприц</h3>
+          <p class="taste">Лёгкий, примерно 8–11%. Цитрусовый, чуть горьковатый, праздничный.</p>
+          <h4>На 1 бокал</h4>
+          <ul>
+            <li>60 мл Aperol</li>
+            <li>90 мл сухого игристого</li>
+            <li>30 мл газированной воды</li>
+            <li>долька апельсина и лёд</li>
+          </ul>
+          <p class="taste">Пропорция: 3 части игристого, 2 части Aperol, 1 часть газированной воды.</p>
+          <h4>Как сделать</h4>
+          <ol>
+            <li>Наполнить большой бокал льдом.</li>
+            <li>Влить игристое, затем Aperol, затем газированную воду.</li>
+            <li>Аккуратно перемешать ложкой один раз.</li>
+            <li>Украсить долькой апельсина.</li>
+          </ol>
+          <h4>На 2 бокала</h4>
+          <ul>
+            <li>Aperol — 120 мл</li>
+            <li>Игристое — 180 мл из бутылок к ужину</li>
+            <li>Газированная вода — 60 мл</li>
+            <li>Апельсин — 2 дольки</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cock">
+        <div class="ph"><img src="images/cocktail-gin-tonic.jpg" alt="Джин-тоник со льдом, зёрнами граната, лимоном и розмарином" loading="lazy" width="1100" height="825"><span class="tag">Зимний лонг</span></div>
+        <div class="body">
+          <h3>Джин-тоник с гранатом и розмарином</h3>
+          <p class="taste">Средняя крепость, примерно 10–12%. Свежий, хвойный, с кислинкой граната.</p>
+          <h4>На 1 бокал</h4>
+          <ul>
+            <li>50 мл джина</li>
+            <li>150 мл тоника</li>
+            <li>1 ст. л. зёрен граната</li>
+            <li>долька лимона, щепотка сушёного розмарина, лёд</li>
+          </ul>
+          <p class="taste">Пропорция: 1 часть джина и 3 части тоника.</p>
+          <h4>Как сделать</h4>
+          <ol>
+            <li>Наполнить высокий бокал льдом.</li>
+            <li>Влить джин, затем тоник.</li>
+            <li>Добавить зёрна граната и дольку лимона.</li>
+            <li>Сверху — щепотку сушёного розмарина, перемешать ложкой.</li>
+          </ol>
+          <h4>На 2 бокала</h4>
+          <ul>
+            <li>Джин — 100 мл</li>
+            <li>Тоник — 300 мл</li>
+            <li>Гранат и лимон — из продуктового списка</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="need" id="cocktail-need">
+      <div class="need-card home">
+        <h3>Уже есть дома</h3>
+        <ul>
+          <li>Sheridan's — докупать не нужно</li>
+        </ul>
+      </div>
+      <div class="need-card">
+        <h3>Докупить из алкоголя</h3>
+        <ul>
+          <li>Водка — 1 бут. 0,5 л</li>
+          <li>Aperol — 1 бут. 0,7 л</li>
+          <li>Джин — 1 бут. 0,5 л</li>
+          <li>Игристое — не отдельная покупка: 2 бут. к ужину, из них около 180 мл на два шприца</li>
+        </ul>
+      </div>
+      <div class="need-card">
+        <h3>Докупить из миксеров</h3>
+        <ul>
+          <li>Лёд — 2 кг</li>
+          <li>Тоник — 1 л</li>
+          <li>Какао — только если есть дома, не обязательно</li>
+        </ul>
+      </div>
+      <div class="need-card">
+        <h3>Уже есть в продуктовом списке</h3>
+        <ul>
+          <li>Апельсины — 1 кг, с запасом на шприц</li>
+          <li>Лимоны — 2 шт.</li>
+          <li>Гранат — 0,6 кг</li>
+          <li>Газированная вода — 1,5 л</li>
+          <li>Розмарин сушёный Kotanyi</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -361,8 +551,8 @@ section{scroll-margin-top:56px}
       <div class="tl-card">
         <h3>30 декабря, вечером</h3>
         <ul>
-          <li>Отварить в мундире картофель (≈ 1,6 кг из 2 кг), морковь 500 г, свёклу 600 г и 10 яиц. Остудить, убрать в холодильник.</li>
-          <li>Запечь куриную грудку 0,5 кг для Оливье: 25–30 минут при 190 °C.</li>
+          <li>Отварить в мундире картофель (≈ 1,1 кг из 1,5 кг), морковь 400 г, свёклу (≈ 400 г из упаковки 600 г) и 7 яиц. Остудить, убрать в холодильник.</li>
+          <li>Запечь куриную грудку 0,4 кг для Оливье: 25–30 минут при 190 °C.</li>
           <li>Натереть утёнка солью, перцем, сушёным тимьяном и розмарином. Оставить в холодильнике без крышки.</li>
           <li>Собрать сельдь под шубой, накрыть и оставить на ночь.</li>
         </ul>
@@ -393,20 +583,20 @@ section{scroll-margin-top:56px}
           <li>Нарезать рулетики из форели.</li>
           <li>Достать утку, дать отдохнуть 15 минут под фольгой, нарезать.</li>
           <li>Заправить салат с рукколой, грушей, мандаринами и бурратой.</li>
-          <li>Охладить игристое (покупается отдельно).</li>
+          <li>Охладить игристое и достать лёд для коктейлей (алкоголь и лёд покупаются отдельно).</li>
         </ul>
       </div>
     </div>
 
     <div class="recipes">
       <details class="recipe">
-        <summary><span class="r-title">Тарталетки с красной икрой</span><span class="r-time">20 минут · 24 шт.</span></summary>
+        <summary><span class="r-title">Тарталетки с красной икрой</span><span class="r-time">20 минут · 12 шт.</span></summary>
         <div class="r-body">
           <h4>Ингредиенты</h4>
           <ul>
-            <li>Тарталетки «Выбор Семьи» — 24 шт. (в упаковке 30, 6 запасных)</li>
-            <li>Сыр творожный Hochland — ≈ 100 г (остальное — в рулетики)</li>
-            <li>Икра лососёвая «Камчатское море» — ≈ 55 г (остальное — украсить Оливье)</li>
+            <li>Тарталетки «Выбор Семьи» — 12 шт. (в упаковке 30, запас остаётся)</li>
+            <li>Сыр творожный Hochland — ≈ 70 г (остальное — в рулетики)</li>
+            <li>Икра лососёвая «Камчатское море» — ≈ 40 г (остальное — украсить Оливье)</li>
             <li>Укроп — несколько веточек</li>
           </ul>
           <h4>Приготовление</h4>
@@ -421,12 +611,12 @@ section{scroll-margin-top:56px}
       </details>
 
       <details class="recipe">
-        <summary><span class="r-title">Рулетики из форели с творожным сыром</span><span class="r-time">25 минут · 12–14 шт.</span></summary>
+        <summary><span class="r-title">Рулетики из форели с творожным сыром</span><span class="r-time">25 минут · 12 шт.</span></summary>
         <div class="r-body">
           <h4>Ингредиенты</h4>
           <ul>
-            <li>Форель Лента слабосолёная, филе-кусок — 200 г</li>
-            <li>Сыр творожный Hochland — ≈ 120 г</li>
+            <li>Форель Лента слабосолёная, филе-кусок — ≈ 150 г из упаковки 200 г</li>
+            <li>Сыр творожный Hochland — ≈ 80 г</li>
             <li>Укроп — ½ пучка</li>
             <li>Лимон — ½ шт. (цедра и несколько долек для подачи)</li>
           </ul>
@@ -449,11 +639,11 @@ section{scroll-margin-top:56px}
             <li>Сыр Лента Fresh Камамбер — 125 г</li>
             <li>Сыр MonBlu с голубой плесенью — 100 г (вместо дорблю)</li>
             <li>Сыр Сыробогатов Пармезан — 180 г</li>
-            <li>Прошутто Cortador — 2 × 80 г</li>
-            <li>Колбаса Черкизово Сервелетти — 2 × 85 г</li>
-            <li>Виноград Шайн Мускат — ≈ 250 г (остальное — на фруктовую тарелку)</li>
+            <li>Прошутто Cortador — 1 × 80 г</li>
+            <li>Колбаса Черкизово Сервелетти — 1 × 85 г</li>
+            <li>Виноград Шайн Мускат — ≈ 200 г (остальное — на фруктовую тарелку)</li>
             <li>Оливки без косточки — 280 г</li>
-            <li>Грецкий орех — ≈ 60 г</li>
+            <li>Грецкий орех — ≈ 40 г</li>
             <li>Мёд «Майский» — 2–3 ст. л.</li>
           </ul>
           <h4>Приготовление</h4>
@@ -467,18 +657,18 @@ section{scroll-margin-top:56px}
       </details>
 
       <details class="recipe">
-        <summary><span class="r-title">Оливье с запечённой куриной грудкой</span><span class="r-time">1 ч 10 мин · ≈ 1,5 кг</span></summary>
+        <summary><span class="r-title">Оливье с запечённой куриной грудкой</span><span class="r-time">1 ч 10 мин · ≈ 1,0 кг</span></summary>
         <div class="r-body">
           <h4>Ингредиенты</h4>
           <ul>
-            <li>Филе грудки куриное Лента Fresh — 0,5 кг</li>
-            <li>Картофель — ≈ 700 г</li>
-            <li>Морковь — ≈ 250 г</li>
-            <li>Яйца — 5 шт.</li>
-            <li>Огурцы солёные «Традиции вкуса» — 300 г</li>
-            <li>Горошек Globus — 400 г</li>
-            <li>Майонез Слобода — ≈ 200 г</li>
-            <li>Икра — ≈ 20 г и укроп для украшения</li>
+            <li>Филе грудки куриное Лента Fresh — 0,4 кг</li>
+            <li>Картофель — ≈ 450 г</li>
+            <li>Морковь — ≈ 170 г</li>
+            <li>Яйца — 4 шт.</li>
+            <li>Огурцы солёные «Традиции вкуса» — ≈ 200 г</li>
+            <li>Горошек Globus — ≈ 270 г из банки 400 г</li>
+            <li>Майонез Слобода — ≈ 140 г</li>
+            <li>Икра — ≈ 15 г и укроп для украшения</li>
             <li>Соль, перец, немного оливкового масла</li>
           </ul>
           <h4>Приготовление</h4>
@@ -493,17 +683,17 @@ section{scroll-margin-top:56px}
       </details>
 
       <details class="recipe">
-        <summary><span class="r-title">Сельдь под шубой</span><span class="r-time">1 ч 20 мин + ночь в холодильнике · ≈ 1,4 кг</span></summary>
+        <summary><span class="r-title">Сельдь под шубой</span><span class="r-time">1 ч 20 мин + ночь в холодильнике · ≈ 0,95 кг</span></summary>
         <div class="r-body">
           <h4>Ингредиенты</h4>
           <ul>
-            <li>Сельдь «Русское море» филе — 230 г</li>
-            <li>Свёкла — 600 г</li>
-            <li>Картофель — ≈ 700 г</li>
-            <li>Морковь — ≈ 250 г</li>
-            <li>Яйца — 4 шт.</li>
+            <li>Сельдь «Русское море» филе — ≈ 160 г из упаковки 230 г</li>
+            <li>Свёкла — ≈ 400 г</li>
+            <li>Картофель — ≈ 450 г</li>
+            <li>Морковь — ≈ 170 г</li>
+            <li>Яйца — 3 шт.</li>
             <li>Лук репчатый — 1 шт. (≈ 100–150 г)</li>
-            <li>Майонез Слобода — ≈ 200 г</li>
+            <li>Майонез Слобода — ≈ 140 г</li>
             <li>Зелёный лук — для украшения</li>
           </ul>
           <h4>Приготовление</h4>
@@ -523,10 +713,10 @@ section{scroll-margin-top:56px}
           <h4>Ингредиенты</h4>
           <ul>
             <li>Салат Рукола — 75 г</li>
-            <li>Груши Пакхам — 0,5 кг (2–3 шт.)</li>
-            <li>Мандарины — 3–4 шт.</li>
-            <li>Сыр Буррата — 2 × 100 г (вместо страчателлы)</li>
-            <li>Грецкий орех — ≈ 60 г</li>
+            <li>Груши Пакхам — ≈ 0,4 кг (2 шт.)</li>
+            <li>Мандарины — 2–3 шт.</li>
+            <li>Сыр Буррата — 1 × 100 г (вместо страчателлы)</li>
+            <li>Грецкий орех — ≈ 40 г</li>
             <li>Гранат — ½ шт. (зёрна)</li>
             <li>Мёд — 1 ст. л., оливковое масло — 3 ст. л., лимон — ½ шт., соль, перец</li>
           </ul>
@@ -547,8 +737,8 @@ section{scroll-margin-top:56px}
           <h4>Ингредиенты</h4>
           <ul>
             <li>Тушка утёнка Озёрка замороженная — 2 кг (разморозить в холодильнике за сутки)</li>
-            <li>Апельсины — 0,7 кг (2–3 шт.)</li>
-            <li>Яблоки Гренни Смит — 0,7 кг (3–4 шт.)</li>
+            <li>Апельсины — ≈ 0,5 кг (2 шт.) для утки, остальное — на Апероль Шприц</li>
+            <li>Яблоки Гренни Смит — 0,5 кг (2–3 шт.)</li>
             <li>Мёд — 3 ст. л., соевый соус Sen Soy — 3 ст. л.</li>
             <li>Чеснок — 3–4 зубчика</li>
             <li>Розмарин и тимьян сушёные Kotanyi — по 1 ч. л.</li>
@@ -572,9 +762,9 @@ section{scroll-margin-top:56px}
         <div class="r-body">
           <h4>Ингредиенты</h4>
           <ul>
-            <li>Картофель белый мытый — 1 кг (вместо беби-картофеля)</li>
-            <li>Оливковое масло Filippo Berio — 3–4 ст. л.</li>
-            <li>Чеснок — 4–5 зубчиков</li>
+            <li>Картофель белый мытый — 0,7 кг (вместо беби-картофеля)</li>
+            <li>Оливковое масло Filippo Berio — 2–3 ст. л.</li>
+            <li>Чеснок — 3–4 зубчика</li>
             <li>Розмарин сушёный Kotanyi — 1–2 ч. л.</li>
             <li>Соль, перец</li>
           </ul>
@@ -594,26 +784,26 @@ section{scroll-margin-top:56px}
 
 <section id="cart">
   <div class="wrap">
-    <div class="sec-head"><h2>Собранная корзина в Супер Ленте</h2><span class="note">Без алкоголя · Яндекс Деливери</span></div>
+    <div class="sec-head"><h2>Ориентир по ценам Супер Ленты</h2><span class="note">На 4 взрослых · без алкоголя</span></div>
     <div class="cart-box">
       <div class="cart-info">
         <div class="cart-total">
-          <div class="cart-sum">8 258 ₽</div>
-          <div class="cart-pp">≈ 1 376 ₽ на человека из 6</div>
+          <div class="cart-sum">7 552 ₽</div>
+          <div class="cart-pp">≈ 1 888 ₽ на человека из 4, с доставкой</div>
         </div>
         <dl class="cart-lines">
-          <div><dt>42 товара</dt><dd>7 609 ₽</dd></div>
-          <div><dt>Доставка</dt><dd>649 ₽</dd></div>
-          <div class="sum"><dt>Итого</dt><dd>8 258 ₽</dd></div>
+          <div><dt>42 товара на 4 взрослых</dt><dd>6 903 ₽</dd></div>
+          <div><dt>Доставка, ориентир</dt><dd>649 ₽</dd></div>
+          <div class="sum"><dt>Итого</dt><dd>7 552 ₽</dd></div>
         </dl>
-        <p class="cart-note">В списке корзин Деливери отображается <b>8 347 ₽</b> (+89 ₽ — ориентировочно сервисный сбор, точная сумма видна на шаге оформления). Даже с ним это ≈ 1 391 ₽ на человека — ниже бюджета 1 500–1 700 ₽ на человека.</p>
+        <p class="cart-note">Без доставки продукты стоят <b>6 903 ₽</b>, это ≈ 1 726 ₽ на человека из 4. С доставкой — ≈ 1 888 ₽ на человека. Оба варианта укладываются в бюджет до 1 700–2 000 ₽ с человека. Алкоголь, лёд и тоник в эту сумму не входят.</p>
         <a class="btn" href="https://market-delivery.yandex.ru/retail/lenta_onlajn" target="_blank" rel="noopener">Открыть Супер Ленту в Деливери</a>
-        <p class="cart-note">Отдельной публичной ссылки «поделиться корзиной» у Деливери нет, поэтому в <a href="#shopping">списке покупок</a> ниже дана прямая ссылка на каждый из 42 товаров. Корзина собрана на аккаунте Кирилла — чтобы повторить её, откройте товары по ссылкам.</p>
-        <p class="cart-note"><b>Замены по наличию:</b> беби-картофель → белый мытый картофель 1 кг; страчателла → буррата 2 × 100 г; дорблю → сыр MonBlu с голубой плесенью 100 г; свежие розмарин и тимьян → сушёные Kotanyi.</p>
+        <p class="cart-note">Это пересчёт, а не новая собранная корзина. Цены взяты из корзины Супер Ленты от 21 декабря, которая была собрана на 6 взрослых. Весовые позиции уменьшены пропорционально, штучные упаковки, которые нельзя купить меньше, оставлены целиком. В <a href="#shopping">списке покупок</a> сохранены прямые ссылки на те же 42 товара.</p>
+        <p class="cart-note"><b>Замены по наличию:</b> беби-картофель → белый мытый картофель, на 4 взрослых 0,7 кг; страчателла → буррата, на 4 взрослых 1 × 100 г; дорблю → сыр MonBlu с голубой плесенью 100 г; свежие розмарин и тимьян → сушёные Kotanyi.</p>
       </div>
       <figure class="cart-shot">
-        <a href="images/cart-lenta.jpg" target="_blank" rel="noopener"><img src="images/cart-lenta.jpg" alt="Скриншот корзины в Супер Ленте: товары, доставка 649 ₽ и итог 7 609 ₽" loading="lazy" width="344" height="960"></a>
-        <figcaption>Скриншот корзины — нажмите, чтобы открыть в полном размере</figcaption>
+        <a href="images/cart-lenta.jpg" target="_blank" rel="noopener"><img src="images/cart-lenta.jpg" alt="Скриншот прежней корзины Супер Ленты на 6 взрослых: доставка 649 ₽, товары 7 609 ₽" loading="lazy" width="344" height="960"></a>
+        <figcaption>Скриншот прежней корзины на 6 взрослых, не итог на 4. Актуальный расчёт на 4 взрослых — в этом блоке. Нажмите, чтобы открыть снимок.</figcaption>
       </figure>
     </div>
   </div>
@@ -621,7 +811,7 @@ section{scroll-margin-top:56px}
 
 <section id="shopping">
   <div class="wrap">
-    <div class="sec-head"><h2>Список покупок и ссылки на товары</h2><span class="note">42 товара Супер Ленты · 7 609 ₽</span></div>
+    <div class="sec-head"><h2>Список покупок и ссылки на товары</h2><span class="note">42 товара · 6 903 ₽ на 4 взрослых</span></div>
     <div class="shop-top">
       <div class="counter" id="counter" aria-live="polite">Куплено <b>0</b> из <b id="total">0</b></div>
       <div class="bar" aria-hidden="true"><i id="bar"></i></div>
@@ -631,7 +821,42 @@ section{scroll-margin-top:56px}
     <div class="alcohol">
       <h3>Алкоголь — отдельно</h3>
       <p>Покупается отдельно и в бюджет корзины не входит.</p>
-      <ul><li>Игристое — 3 бут.</li><li>Белое сухое вино — 1 бут.</li><li>Красное сухое вино — 1 бут.</li></ul>
+      <ul><li>Игристое — 2 бут. (ужин, куранты и Апероль Шприц)</li><li>Вино сухое — 1 бут.</li></ul>
+    </div>
+
+    <div class="alcohol" id="cocktail-shop">
+      <h3>Что нужно для коктейлей</h3>
+      <p>Отдельно от продуктового бюджета. Расчёт — по 2 бокала каждого из трёх коктейлей на 4 взрослых.</p>
+      <div class="need">
+        <div class="need-card home">
+          <h3>Уже есть дома</h3>
+          <ul><li>Sheridan's — докупать не нужно</li></ul>
+        </div>
+        <div class="need-card">
+          <h3>Докупить из алкоголя</h3>
+          <ul>
+            <li>Водка — 1 бут. 0,5 л</li>
+            <li>Aperol — 1 бут. 0,7 л</li>
+            <li>Джин — 1 бут. 0,5 л</li>
+          </ul>
+        </div>
+        <div class="need-card">
+          <h3>Докупить из миксеров</h3>
+          <ul>
+            <li>Лёд — 2 кг</li>
+            <li>Тоник — 1 л</li>
+          </ul>
+        </div>
+        <div class="need-card">
+          <h3>Уже в продуктовом списке</h3>
+          <ul>
+            <li>Апельсины, лимоны, гранат</li>
+            <li>Газированная вода 1,5 л</li>
+            <li>Розмарин сушёный</li>
+            <li>Игристое — из 2 бутылок к столу</li>
+          </ul>
+        </div>
+      </div>
     </div>
     <p class="shop-note">Название товара — ссылка на его страницу в Супер Ленте (откроется в новой вкладке). Отметки сохраняются в этом браузере — список можно закрыть и открыть позже. Перед покупкой проверьте, что уже есть дома: соль, перец, специи, масло.</p>
   </div>
@@ -691,21 +916,21 @@ section{scroll-margin-top:56px}
     });
   });
 
-  // Список покупок: собранная корзина Супер Ленты (42 товара)
+  // Список покупок на 4 взрослых по ценам Супер Ленты (42 товара)
   // [название, количество, цена, старая цена или null, id товара, пометка о замене или '']
   var DATA = [
     { dept: "Мясо и рыба", items: [
       ["Тушка утёнка Озёрка замороженная, вес", "2 кг", 800, 920, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=98b72a14-603b-4e97-bc87-ea4613ead490", ""],
-      ["Филе грудки куриное Лента Fresh, вес", "0,5 кг", 255, 290, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=24bb0b7a-8bea-4a85-81c4-464b731cee53", ""],
+      ["Филе грудки куриное Лента Fresh, вес", "0,4 кг", 204, 232, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=24bb0b7a-8bea-4a85-81c4-464b731cee53", ""],
       ["Форель Лента слабосолёная, филе-кусок, 200 г", "1 шт", 360, 550, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2b570f23-e241-4dc4-8a08-8200cb7d0e3a", ""],
       ["Сельдь атлантическая Бочковая «Русское море», филе, 230 г", "1 шт", 160, 190, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=5042b8f3-01b2-4c24-9407-8ab0a9be6785", ""],
-      ["Прошутто Cortador, 80 г", "2 шт", 320, 500, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=4010fb1b-5592-4757-808e-4cea1f088053", ""],
-      ["Колбаса Черкизово Сервелетти, 85 г", "2 шт", 260, 360, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2afb9537-a6af-446e-af8c-c25eda4b6f90", ""]
+      ["Прошутто Cortador, 80 г", "1 шт", 160, 250, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=4010fb1b-5592-4757-808e-4cea1f088053", ""],
+      ["Колбаса Черкизово Сервелетти, 85 г", "1 шт", 130, 180, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2afb9537-a6af-446e-af8c-c25eda4b6f90", ""]
     ]},
     { dept: "Овощи и зелень", items: [
-      ["Картофель, вес", "2 кг", 80, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=75184014-61c3-4669-9c18-91afe964958c", ""],
-      ["Картофель белый мытый, весовой", "1 кг", 60, 70, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=e7d2fedd-0d35-4177-a175-a8f015b432b9", "Замена: вместо беби-картофеля"],
-      ["Морковь, вес", "0,5 кг", 17, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=ae822ee9-cbe7-441e-ae6a-d30338e17815", ""],
+      ["Картофель, вес", "1,5 кг", 60, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=75184014-61c3-4669-9c18-91afe964958c", ""],
+      ["Картофель белый мытый, весовой", "0,7 кг", 42, 49, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=e7d2fedd-0d35-4177-a175-a8f015b432b9", "Замена: вместо беби-картофеля"],
+      ["Морковь, вес", "0,4 кг", 14, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=ae822ee9-cbe7-441e-ae6a-d30338e17815", ""],
       ["Свёкла фасованная, 600 г", "1 шт", 70, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d469d2dd-bc44-490b-b4ca-c84f68709b13", ""],
       ["Лук репчатый, вес", "0,5 кг", 22, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=07efdd04-8538-4711-b0cf-eea477cf83c6", ""],
       ["Огурцы солёные «Традиции вкуса», 300 г", "1 шт", 100, 130, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=7ca1b9fe-222f-4f37-9e9b-4598a50160c2", ""],
@@ -717,16 +942,16 @@ section{scroll-margin-top:56px}
       ["Тимьян Kotanyi, 14 г", "1 шт", 60, 130, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2d835c36-f4d1-43ba-aadf-e0ffeab4ff7e", "Замена: сушёный вместо свежего"]
     ]},
     { dept: "Фрукты", items: [
-      ["Мандарины, вес", "1,5 кг", 285, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=28b8999b-bdb1-4cd4-a840-25e113357ca6", ""],
+      ["Мандарины, вес", "1 кг", 190, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=28b8999b-bdb1-4cd4-a840-25e113357ca6", ""],
       ["Виноград Шайн Мускат без косточек, 500 г", "1 шт", 280, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=39251db1-4dd7-4d24-88b7-9d1f7b784cdd", ""],
       ["Гранаты Лента Fresh, вес", "0,6 кг", 168, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=56326bcb-410b-4170-91f3-ae44ea1de401", ""],
       ["Лимоны, 2 шт (200 г)", "1 уп.", 130, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=80d64b2a-e5c6-459a-9cb7-756fd9ed0309", ""],
       ["Груши Пакхам, вес", "0,5 кг", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=a6bbadae-3cf4-4649-b6f7-d8c2453abdd6", ""],
-      ["Апельсины, вес", "0,7 кг", 105, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3839572d-7f29-4f42-aee3-58901f59c409", ""],
-      ["Яблоки Гренни Смит, вес", "0,7 кг", 84, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2d09d78d-9354-4af8-8690-deb0f9cdb30a", ""]
+      ["Апельсины, вес", "1 кг", 150, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3839572d-7f29-4f42-aee3-58901f59c409", ""],
+      ["Яблоки Гренни Смит, вес", "0,5 кг", 60, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2d09d78d-9354-4af8-8690-deb0f9cdb30a", ""]
     ]},
     { dept: "Сыры и молочка", items: [
-      ["Сыр Буррата Городецкая сыроварня, 100 г", "2 шт", 340, 400, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=57251d0c-600d-4142-9b10-75d638a325cb", "Замена: вместо страчателлы"],
+      ["Сыр Буррата Городецкая сыроварня, 100 г", "1 шт", 170, 200, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=57251d0c-600d-4142-9b10-75d638a325cb", "Замена: вместо страчателлы"],
       ["Сыр Сыробогатов Пармезан, 180 г", "1 шт", 220, 330, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=41e95c0b-2f15-4ad1-a577-ab2b4fca6e15", ""],
       ["Сыр Лента Fresh Камамбер, 125 г", "1 шт", 210, 260, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=33f97ca6-8c97-4cb2-afff-0fa03e3e1112", ""],
       ["Сыр MonBlu с голубой плесенью, 100 г", "1 шт", 170, 325, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d8b1bea7-2dc4-4ca5-af85-6e177ff33f0c", "Замена: вместо дорблю"],
@@ -738,7 +963,7 @@ section{scroll-margin-top:56px}
       ["Икра лососёвая «Камчатское море», 75 г", "1 шт", 1000, 1299, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=9898227d-42ef-4d56-925c-23950c951668", ""],
       ["Масло оливковое Filippo Berio Extra Virgin, 250 мл", "1 шт", 320, 650, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=5c91f745-38ae-4506-bc61-e146effd665d", ""],
       ["Мёд «Майский», 500 г", "1 шт", 180, 200, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=9caba35d-0ef7-416d-88c8-c2528f57cdbc", ""],
-      ["Орех грецкий очищенный, 60 г", "2 шт", 160, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=220835b2-8f82-4081-adb2-0427eed0bde7", ""],
+      ["Орех грецкий очищенный, 60 г", "1 шт", 80, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=220835b2-8f82-4081-adb2-0427eed0bde7", ""],
       ["Тарталетки «Выбор Семьи», 180 г (30 шт)", "1 уп.", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=39b70e66-1beb-4202-9a60-ba23ff42ba64", ""],
       ["Оливки «365 дней» без косточки, 280 г", "1 шт", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=8ab20587-c05f-46b1-a30e-7e9c518bdffb", ""],
       ["Горошек Globus, 400 г", "1 шт", 100, 120, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3f8e3e16-cc8a-4542-be20-7d2ff5aebb26", ""],
@@ -752,7 +977,7 @@ section{scroll-margin-top:56px}
 
   function rub(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
 
-  var KEY = 'ny-menu-2027-cart-v3';
+  var KEY = 'ny-menu-2027-cart-v4';
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { saved = {}; }
 
