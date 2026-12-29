@@ -793,7 +793,7 @@ section{scroll-margin-top:56px}
   <div class="wrap">
     <div class="sec-head"><h2>Список покупок и ссылки на товары</h2><span class="note">30 товаров · 3 818 ₽ на 4 взрослых</span></div>
     <div class="shop-top">
-      <div class="counter" id="counter" aria-live="polite">Куплено <b>0</b> из <b id="total">0</b></div>
+      <div class="counter" id="counter" aria-live="polite">Куплено <b>0</b> из <b id="total">0</b> <span style="color:var(--gold2);font-weight:600;font-size:14px">✅ Всё куплено 29.12</span></div>
       <div class="bar" aria-hidden="true"><i id="bar"></i></div>
       <button type="button" class="reset" id="reset">Сбросить отметки</button>
     </div>
@@ -961,7 +961,7 @@ section{scroll-margin-top:56px}
 
   function rub(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
 
-  var KEY = 'ny-menu-2027-cart-v10';
+  var KEY = 'ny-menu-2027-unchecked-v11'; // по умолчанию всё куплено (29.12.2026)
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { saved = {}; }
 
@@ -983,7 +983,7 @@ section{scroll-margin-top:56px}
       row.className = 'item';
       var cb = document.createElement('input');
       cb.type = 'checkbox';
-      cb.checked = !!saved[id || it[0]];
+      cb.checked = !saved[id || it[0]];
       cb.dataset.id = id || it[0];
       cb.setAttribute('aria-label', 'Куплено: ' + it[0]);
       
@@ -1027,7 +1027,7 @@ section{scroll-margin-top:56px}
       if (cb.checked) row.classList.add('done');
       cb.addEventListener('change', function(){
         row.classList.toggle('done', cb.checked);
-        var k = id || it[0]; if (cb.checked) saved[k] = true; else delete saved[k];
+        var k = id || it[0]; if (cb.checked) delete saved[k]; else saved[k] = true;
         try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e) {}
         update();
       });
@@ -1051,8 +1051,8 @@ section{scroll-margin-top:56px}
   }
   document.getElementById('reset').addEventListener('click', function(){
     saved = {};
-    try { localStorage.removeItem(KEY); } catch(e) {}
-    shop.querySelectorAll('input[type=checkbox]').forEach(function(c){ c.checked = false; c.closest('.item').classList.remove('done'); });
+    shop.querySelectorAll('input[type=checkbox]').forEach(function(c){ c.checked = false; saved[c.dataset.id] = true; c.closest('.item').classList.remove('done'); });
+    try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e) {}
     update();
   });
   update();
