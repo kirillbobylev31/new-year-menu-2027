@@ -129,6 +129,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
 .cart-lines dd{margin:0;font-weight:700}
 .cart-lines dd{white-space:nowrap;text-align:right}
 .cart-lines dt{min-width:0}
+.cart-lines .sub{font-size:12.5px;color:var(--dim);font-weight:500;margin-top:2px}
 .cart-lines .sum dt,.cart-lines .sum dd{color:var(--gold2);font-size:18px}
 .cart-note{color:var(--muted);font-size:14.5px;margin:10px 0}
 .cart-note a{color:var(--gold2)}
@@ -136,6 +137,7 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 40px;text
 .btn{display:inline-block;margin:6px 0 4px;background:var(--gold);color:#22170f;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 20px;font-size:15px}
 .btn:hover{background:var(--gold2)}
 .cart-shot{margin:0;text-align:center}
+.cart-shots{display:grid;gap:18px;align-content:start}
 .cart-shot img{width:100%;max-width:344px;margin:0 auto;border-radius:14px;border:1px solid var(--line)}
 .cart-shot figcaption{color:var(--dim);font-size:13px;margin-top:8px}
 
@@ -242,7 +244,7 @@ section{scroll-margin-top:56px}
     <a href="#menu">Меню</a>
     <a href="#cocktails">Коктейли</a>
     <a href="#recipes">Рецепты</a>
-    <a href="#cart">Корзина и ссылки</a>
+    <a href="#cart">Итоги и заказы</a>
     <a href="#shopping">Список покупок</a>
     <a href="#timing">Тайминг</a>
   </div>
@@ -337,7 +339,7 @@ section{scroll-margin-top:56px}
           <div class="body">
             <h4>Запечённая курица с апельсинами и травами</h4>
             <p class="ing">Целая курица, апельсины, мёд, соевый соус, чеснок, сушёные розмарин и тимьян.</p>
-            <dl class="meta"><div><dt>Выход</dt><dd>1 курица ≈ 1,6–1,8 кг</dd></div><div><dt>Время</dt><dd>≈ 2 ч</dd></div></dl>
+            <dl class="meta"><div><dt>Выход</dt><dd>1 курица ≈ 2,23 кг</dd></div><div><dt>Время</dt><dd>≈ 2 ч</dd></div></dl>
             <p class="tip">Дать «отдохнуть» 15 минут под фольгой, подать с кружками апельсина.</p>
           </div>
         </article>
@@ -390,7 +392,7 @@ section{scroll-margin-top:56px}
           <div class="ph"><img src="images/cocktail-paloma.jpg" alt="Палома в обычном бокале со льдом, соляной каёмкой и долькой грейпфрута" loading="lazy" width="576" height="376"><span class="tag">На текиле</span></div>
           <div class="body">
             <h4>Палома</h4>
-            <p class="ing">Светлая текила, грейпфрутовая газировка, сок лайма, соляная каёмка по желанию, лёд.</p>
+            <p class="ing">Светлая текила, тоник Chillout Горький грейпфрут, сок лайма, соляная каёмка по желанию, лёд.</p>
             <dl class="meta"><div><dt>На компанию</dt><dd>8 бокалов · по 2 на человека</dd></div><div><dt>Вкус</dt><dd>грейпфрутовый, освежающий</dd></div></dl>
             <p class="tip">Делается прямо в бокале, шейкер не нужен. Рецепт и расчёт — в разделе «Коктейли».</p>
           </div>
@@ -432,23 +434,23 @@ section{scroll-margin-top:56px}
           <h4>На 1 бокал</h4>
           <ul>
             <li>40 мл светлой текилы</li>
-            <li>150 мл грейпфрутовой газировки</li>
+            <li>150 мл тоника Chillout Горький грейпфрут</li>
             <li>сок дольки лайма</li>
             <li>соляная каёмка по желанию и лёд</li>
           </ul>
-          <p class="taste">Пропорция: 1 часть текилы и почти 4 части грейпфрутовой газировки, плюс сок лайма.</p>
+          <p class="taste">Пропорция: 1 часть текилы и почти 4 части тоника Chillout Горький грейпфрут, плюс сок лайма.</p>
           <h4>Как сделать</h4>
           <ol>
             <li>По желанию сделать соляную каёмку: край бокала смочить соком лайма и обмакнуть в соль.</li>
             <li>Наполнить обычный бокал льдом.</li>
             <li>Влить 40 мл светлой текилы и сок дольки лайма.</li>
-            <li>Долить 150 мл грейпфрутовой газировки и аккуратно перемешать ложкой. Шейкер не нужен.</li>
+            <li>Долить 150 мл тоника Chillout Горький грейпфрут и аккуратно перемешать ложкой. Шейкер не нужен.</li>
           </ol>
           <h4>На 8 бокалов · по 2 на человека</h4>
           <ul>
             <li>Текила светлая — 320 мл, вместе с Текилой Санрайз (400 мл) это 720 мл, берём бутылку 0,7 л</li>
-            <li>Грейпфрутовая газировка — 1,2 л, хватает бутылки 1,5 л</li>
-            <li>Лайм — 2 шт.</li>
+            <li>Тоник Chillout Горький грейпфрут — 1,2 л, хватает 2 бутылок по 0,9 л (куплено 3)</li>
+            <li>Лайм — 2 шт. (куплена упаковка 3 шт.)</li>
             <li>Соль для каёмки — если есть дома</li>
             <li>Лёд</li>
           </ul>
@@ -508,7 +510,7 @@ section{scroll-margin-top:56px}
           <h4>На 8 бокалов · по 2 на человека</h4>
           <ul>
             <li>Текила светлая — 400 мл, вместе с Паломой (320 мл) это 720 мл, берём бутылку 0,7 л</li>
-            <li>Апельсиновый сок — 1,2 л, поэтому берём 2 упаковки J7 по 0,97 л</li>
+            <li>Апельсиновый сок — 1,2 л (куплено 3 упаковки J7 по 0,97 л)</li>
             <li>Сироп гренадин — 120 мл</li>
             <li>Апельсин для украшения — из продуктового списка</li>
           </ul>
@@ -518,7 +520,7 @@ section{scroll-margin-top:56px}
 
     <div class="need" id="cocktail-need">
       <div class="need-card">
-        <h3>На 24 коктейля — 5 228 ₽</h3>
+        <h3>На 24 коктейля — 5 451,99 ₽</h3>
         <ul>
           <li><a href="https://www.perekrestok.ru/product/aperitiv-aperol-11-700ml--3398930" target="_blank" rel="noopener">Aperol 0,7 л</a> — 1 бут., 1 699 ₽ (куплено в Перекрёстке)</li>
           <li>Игристое Левъ Голицынъ «Наследие Мастера» белое брют 0,75 л — 1 бут. на 8 Апероль Шприцев, 479,99 ₽ (куплено в Перекрёстке)</li>
@@ -526,13 +528,14 @@ section{scroll-margin-top:56px}
         </ul>
       </div>
       <div class="need-card">
-        <h3>Докупить из миксеров</h3>
+        <h3>✅ Миксеры — куплены 29.12</h3>
         <ul>
           <li>Лёд — 5–6 кг с запасом (часть — мелкий/колотый): 0 ₽, заморозить дома в пакетах 30 декабря и часть расколоть в полотенце скалкой, или докупить готовый мелкий лёд</li>
-          <li><a href="https://lenta.com/catalog/apelsinovyjj-887/?filter.brand-238=j7-10764436" target="_blank" rel="noopener">Сок J7 Апельсин 0,97 л</a> — 2 шт., 220 ₽ × 2 = 440 ₽ (нужно 1,2 л)</li>
-          <li><a href="https://lenta.com/catalog/tolko-v-lente-18359/?filter.nachinkadobavki-3=granat-8029867" target="_blank" rel="noopener">Сироп Bonvida Гренадин 1 л</a> — 1 бут., 370 ₽</li>
-          <li>Грейпфрутовая газировка 1,5 л — 1 бут., 240 ₽</li>
-          <li>Лайм — 2 шт., 100 ₽</li>
+          <li>✅ Сок J7 Апельсин 0,97 л — 3 шт. × 220 ₽ = 660 ₽ (Лента)</li>
+          <li>✅ Сироп Barline Гренадин 375 мл — 1 шт., 241 ₽ (Перекрёсток)</li>
+          <li>✅ Тоник Chillout Горький грейпфрут 0,9 л — 3 шт. × 95 ₽ = 285 ₽ (Лента), для Паломы</li>
+          <li>✅ Лайм Маркет Fresh, упаковка 3 шт. — 188 ₽ (Перекрёсток)</li>
+            <li>✅ Лимоны, 2 шт. — 140 ₽ (Лента)</li>
         </ul>
       </div>
       <div class="need-card">
@@ -549,7 +552,7 @@ section{scroll-margin-top:56px}
 <section id="recipes">
   <div class="wrap">
     <div class="sec-head"><h2>Пошаговые рецепты и таймлайн</h2><span class="note">Пропорции — под купленную корзину</span></div>
-    <p class="rec-intro">Нажмите на блюдо, чтобы раскрыть рецепт. Все количества взяты из собранной корзины Супер Ленты, включая замены: белый мытый картофель вместо беби-картофеля и сушёные розмарин и тимьян Kotanyi.</p>
+    <p class="rec-intro">Нажмите на блюдо, чтобы раскрыть рецепт. Все количества взяты из заказов 29.12 (Супер Лента и Перекрёсток), включая замены: белый мытый картофель вместо беби-картофеля и сушёные розмарин и тимьян Kotanyi.</p>
 
     <div class="tl-cards">
       <div class="tl-card">
@@ -640,9 +643,9 @@ section{scroll-margin-top:56px}
           <ul>
             <li>Сыр MonBlu с голубой плесенью — 100 г (вместо дорблю)</li>
             <li>Сыр Сыробогатов Пармезан — 180 г</li>
-            <li>Прошутто Cortador — 1 × 80 г</li>
+            <li>Прошутто Крудо Маркет Collection с трюфелем — 1 × 70 г</li>
             <li>Колбаса Черкизово Сервелетти — 1 × 85 г</li>
-            <li>Оливки без косточки — 280 г</li>
+            <li>Оливки зелёные Бондюэль без косточки — 300 г</li>
             <li>Грецкий орех — ≈ 40 г</li>
             <li>Мёд «Майский» — 2–3 ст. л.</li>
           </ul>
@@ -665,7 +668,7 @@ section{scroll-margin-top:56px}
             <li>Картофель — ≈ 320 г</li>
             <li>Морковь — ≈ 120 г</li>
             <li>Яйца — 3 шт.</li>
-            <li>Огурцы солёные «Традиции вкуса» — ≈ 150 г</li>
+            <li>Корнишоны маринованные Бондюэль — ≈ 150 г из банки 540 г</li>
             <li>Горошек Globus — ≈ 200 г из банки 400 г</li>
             <li>Майонез Слобода — ≈ 100 г</li>
             <li>Икра — ≈ 15 г и укроп для украшения</li>
@@ -712,7 +715,7 @@ section{scroll-margin-top:56px}
         <div class="r-body">
           <h4>Ингредиенты</h4>
           <ul>
-            <li>Тушка курицы — 1,6–1,8 кг (если замороженная, разморозить в холодильнике за сутки)</li>
+            <li>Тушка курицы Петелинка — 2,23 кг (если замороженная, разморозить в холодильнике за сутки)</li>
             <li>Апельсины — ≈ 0,5 кг (2 шт.) для курицы, остальное — на коктейли</li>
             <li>Мёд — 3 ст. л., соевый соус Sen Soy — 3 ст. л.</li>
             <li>Чеснок — 3–4 зубчика</li>
@@ -759,39 +762,42 @@ section{scroll-margin-top:56px}
 
 <section id="cart">
   <div class="wrap">
-    <div class="sec-head"><h2>Итоговый бюджет</h2><span class="note">На 4 взрослых · цены Ленты</span></div>
+    <div class="sec-head"><h2>Итоговый бюджет</h2><span class="note">На 4 взрослых · всё куплено, по фактическим заказам</span></div>
     <div class="cart-box">
       <div class="cart-info">
         <div class="cart-total">
-          <div class="cart-sum">10 675 ₽</div>
-          <div class="cart-pp">≈ 2 669 ₽ на человека из 4 — еда с доставкой + бар</div>
+          <div class="cart-sum">11 263,28 ₽</div>
+          <div class="cart-pp">≈ 2 815,82 ₽ на человека из 4 — еда с доставкой + алкоголь</div>
         </div>
         <dl class="cart-lines">
-          <div><dt>1. Продукты, 30 товаров</dt><dd>3 818 ₽</dd></div>
-          <div><dt>Продукты на человека</dt><dd>≈ 955 ₽</dd></div>
-          <div><dt>Продукты с доставкой 649 ₽</dt><dd>4 467 ₽ · ≈ 1 117 ₽/чел.</dd></div>
-          <div><dt>2. На 24 коктейля</dt><dd>5 228 ₽ · ≈ 1 307 ₽/чел.</dd></div>
-          <div><dt>К столу: игристое и вино</dt><dd>980 ₽</dd></div>
-          <div><dt>Весь бар: коктейли + стол</dt><dd>6 208 ₽ · ≈ 1 552 ₽/чел.</dd></div>
-          <div class="sum"><dt>3. Еда + бар, без доставки</dt><dd>10 026 ₽ · ≈ 2 507 ₽/чел.</dd></div>
-          <div class="sum"><dt>Еда + бар, с доставкой</dt><dd>10 675 ₽ · ≈ 2 669 ₽/чел.</dd></div>
+          <div><dt>1. Заказ Супер Ленты, 29.12<div class="sub">30 позиций: товары 4 682 ₽ + доставка 198 ₽ + сбор 89 ₽</div></dt><dd>4 969 ₽</dd></div>
+          <div><dt>Заказ Перекрёстка, 29.12<div class="sub">4 позиции: товары 1 487,3 ₽ + доставка 179 ₽ + сбор 70 ₽</div></dt><dd>1 736,3 ₽</dd></div>
+          <div><dt>Еда с доставкой: Лента + Перекрёсток<div class="sub">≈ 1 676,33 ₽ на человека</div></dt><dd>6 705,3 ₽</dd></div>
+          <div><dt>2. Алкоголь, чек Перекрёстка 28.12<div class="sub">≈ 1 139,50 ₽ на человека</div></dt><dd>4 557,98 ₽</dd></div>
+          <div><dt>Миксеры для коктейлей<div class="sub">уже входят в заказы еды</div></dt><dd>1 514 ₽</dd></div>
+          <div><dt>Бар с миксерами<div class="sub">алкоголь + миксеры, ≈ 1 518 ₽ на человека</div></dt><dd>6 071,98 ₽</dd></div>
+          <div class="sum"><dt>3. Всё куплено<div class="sub">еда с доставкой + алкоголь, ≈ 2 815,82 ₽ на человека</div></dt><dd>11 263,28 ₽</dd></div>
         </dl>
-        <p class="cart-note">Продукты без алкоголя укладываются в бюджет до 1 700–2 000 ₽ с человека: ≈ 955 ₽ без доставки и ≈ 1 117 ₽ с доставкой. Aperol, Olmeca и 2 бут. игристого уже куплены в Перекрёстке по чеку (4 557,98 ₽), миксеры и вино посчитаны по ценам Ленты. Красная икра, оливковое масло, грецкие орехи, соевый соус, розмарин и тимьян уже есть дома, лёд замораживаем дома — всё это 0 ₽. На 24 коктейля — 5 228 ₽, к столу ещё игристое и вино — 980 ₽.</p>
-        <a class="btn" href="https://market-delivery.yandex.ru/retail/lenta_onlajn" target="_blank" rel="noopener">Открыть Супер Ленту в Деливери</a>
-        <p class="cart-note">Это пересчёт, а не новая собранная корзина. Цены взяты из корзины Супер Ленты от 21 декабря, которая была собрана на 6 взрослых. Весовые позиции уменьшены пропорционально, штучные упаковки, которые нельзя купить меньше, оставлены целиком. В <a href="#shopping">списке покупок</a> сохранены прямые ссылки на товары. Курица Петелинка — ≈ 450 ₽ за тушку ≈ 1,7 кг по цене Ленты по Карте №1; багет — ориентир ≈ 60 ₽.</p>
-        <p class="cart-note"><b>Замены по наличию:</b> беби-картофель → белый мытый картофель, на 4 взрослых 0,7 кг; дорблю → сыр MonBlu с голубой плесенью 100 г; свежие розмарин и тимьян → сушёные Kotanyi.</p>
+        <p class="cart-note">Всё заказано и куплено: еда — два заказа 29.12 в Деливери (Супер Лента и Перекрёсток), алкоголь — чек Перекрёстка 28.12: Aperol 1 699 ₽ + текила Olmeca 1 899 ₽ + игристое 2 × 479,99 ₽ = 4 557,98 ₽. Миксеры для коктейлей (сок J7 ×3 — 660 ₽, тоник Chillout ×3 — 285 ₽, гренадин Barline — 241 ₽, лайм 3 шт. — 188 ₽, лимоны 2 шт. — 140 ₽) уже входят в заказы еды, поэтому в общий итог второй раз не прибавляются. Красная икра, оливковое масло, грецкие орехи, соевый соус, розмарин и тимьян уже есть дома, лёд замораживаем дома — всё это 0 ₽.</p>
+        <p class="cart-note">В заказе Перекрёстка курица оказалась 2,23 кг вместо 2 кг, отсюда доплата 71,3 ₽ — она уже учтена в 1 736,3 ₽. Все позиции <a href="#shopping">списка покупок</a> отмечены как купленные.</p>
       </div>
-      <figure class="cart-shot">
-        <a href="images/cart-lenta.jpg" target="_blank" rel="noopener"><img src="images/cart-lenta.jpg" alt="Скриншот прежней корзины Супер Ленты на 6 взрослых: доставка 649 ₽, товары 7 609 ₽" loading="lazy" width="344" height="960"></a>
-        <figcaption>Скриншот прежней корзины на 6 взрослых, не итог на 4. Актуальный расчёт на 4 взрослых — в этом блоке. Нажмите, чтобы открыть снимок.</figcaption>
-      </figure>
+      <div class="cart-shots">
+        <figure class="cart-shot">
+          <a href="images/order-lenta.jpg" target="_blank" rel="noopener"><img src="images/order-lenta.jpg" alt="Заказ Супер Ленты от 29.12: 30 позиций, товары 4 682 ₽, итого 4 969 ₽" loading="lazy" width="700" height="4096"></a>
+          <figcaption>Заказ Супер Ленты, 29.12 — 4 969 ₽</figcaption>
+        </figure>
+        <figure class="cart-shot">
+          <a href="images/order-perekrestok.jpg" target="_blank" rel="noopener"><img src="images/order-perekrestok.jpg" alt="Заказ Перекрёстка от 29.12: прошутто, гренадин, лайм и курица, итого 1 736,3 ₽" loading="lazy" width="700" height="1342"></a>
+          <figcaption>Заказ Перекрёстка, 29.12 — 1 736,3 ₽</figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="shopping">
   <div class="wrap">
-    <div class="sec-head"><h2>Список покупок и ссылки на товары</h2><span class="note">30 товаров · 3 818 ₽ на 4 взрослых</span></div>
+    <div class="sec-head"><h2>Список покупок и ссылки на товары</h2><span class="note">34 позиции · товары 6 169,3 ₽ · всё куплено 29.12</span></div>
     <div class="shop-top">
       <div class="counter" id="counter" aria-live="polite">Куплено <b>0</b> из <b id="total">0</b> <span style="color:var(--gold2);font-weight:600;font-size:14px">✅ Всё куплено 29.12</span></div>
       <div class="bar" aria-hidden="true"><i id="bar"></i></div>
@@ -804,11 +810,12 @@ section{scroll-margin-top:56px}
     </div>
     <div class="alcohol">
       <h3>Алкоголь — отдельно</h3>
-      <p>Покупается отдельно от продуктов (Aperol, Olmeca и игристое уже куплены в Перекрёстке по чеку на 4 557,98 ₽). Входит в итог «Бар и алкоголь».</p>
+      <p>✅ Куплено 28.12 в Перекрёстке, чек на 4 557,98 ₽. Покупалось отдельно от продуктов.</p>
       <ul>
-        <li>Игристое Левъ Голицынъ «Наследие Мастера» белое брют 0,75 л — 2 бут. × 479,99 ₽ = 959,98 ₽ (куплено в Перекрёстке): 1 на Апероль Шприц и 1 под куранты</li>
-        <li>Вино сухое/полусухое 0,75 л — 1 бут. к ужину, 500 ₽</li>
-      </ul>
+        <li>✅ <a href="https://www.perekrestok.ru/product/aperitiv-aperol-11-700ml--3398930" target="_blank" rel="noopener">Aperol 0,7 л</a> — 1 бут., 1 699 ₽ (куплено в Перекрёстке)</li>
+        <li>✅ <a href="https://www.perekrestok.ru/product/tekila-olmeca-silver-700ml--4286732" target="_blank" rel="noopener">Текила Olmeca Silver 0,7 л</a> — 1 бут., 1 899 ₽ (куплено в Перекрёстке)</li>
+        <li>✅ Игристое Левъ Голицынъ «Наследие Мастера» белое брют 0,75 л — 2 бут. × 479,99 ₽ = 959,98 ₽ (куплено в Перекрёстке): 1 на Апероль Шприц и 1 под куранты</li>
+              </ul>
     </div>
 
     <div class="alcohol" id="cocktail-shop">
@@ -816,7 +823,7 @@ section{scroll-margin-top:56px}
       <p>Отдельно от продуктового бюджета. Расчёт — каждому по 2 бокала каждого из трёх коктейлей: по 8 бокалов каждого, всего 24 бокала на 4 взрослых.</p>
       <div class="need">
         <div class="need-card">
-          <h3>На 24 коктейля — 5 228 ₽</h3>
+          <h3>На 24 коктейля — 5 451,99 ₽</h3>
           <ul>
             <li><a href="https://www.perekrestok.ru/product/aperitiv-aperol-11-700ml--3398930" target="_blank" rel="noopener">Aperol 0,7 л</a> — 1 бут., 1 699 ₽ (куплено в Перекрёстке)</li>
             <li>Игристое Левъ Голицынъ «Наследие Мастера» белое брют 0,75 л — 1 бут. на 8 Апероль Шприцев, 479,99 ₽ (куплено в Перекрёстке)</li>
@@ -824,13 +831,14 @@ section{scroll-margin-top:56px}
           </ul>
         </div>
         <div class="need-card">
-          <h3>Докупить из миксеров</h3>
+          <h3>✅ Миксеры — куплены 29.12</h3>
           <ul>
             <li>Лёд — 5–6 кг с запасом (часть — мелкий/колотый): 0 ₽, заморозить дома в пакетах 30 декабря и часть расколоть в полотенце скалкой, или докупить готовый мелкий лёд</li>
-            <li><a href="https://lenta.com/catalog/apelsinovyjj-887/?filter.brand-238=j7-10764436" target="_blank" rel="noopener">Сок J7 Апельсин 0,97 л</a> — 2 шт., 220 ₽ × 2 = 440 ₽ (нужно 1,2 л)</li>
-          <li><a href="https://lenta.com/catalog/tolko-v-lente-18359/?filter.nachinkadobavki-3=granat-8029867" target="_blank" rel="noopener">Сироп Bonvida Гренадин 1 л</a> — 1 бут., 370 ₽</li>
-            <li>Грейпфрутовая газировка 1,5 л — 1 бут., 240 ₽</li>
-            <li>Лайм — 2 шт., 100 ₽</li>
+            <li>✅ Сок J7 Апельсин 0,97 л — 3 шт. × 220 ₽ = 660 ₽ (Лента)</li>
+          <li>✅ Сироп Barline Гренадин 375 мл — 1 шт., 241 ₽ (Перекрёсток)</li>
+            <li>✅ Тоник Chillout Горький грейпфрут 0,9 л — 3 шт. × 95 ₽ = 285 ₽ (Лента), для Паломы</li>
+            <li>✅ Лайм Маркет Fresh, упаковка 3 шт. — 188 ₽ (Перекрёсток)</li>
+            <li>✅ Лимоны, 2 шт. — 140 ₽ (Лента)</li>
           </ul>
         </div>
         <div class="need-card">
@@ -846,18 +854,18 @@ section{scroll-margin-top:56px}
 
     <div class="alcohol" id="totals">
       <h3>Итоги</h3>
-      <dl class="cart-lines" style="max-width:560px">
-        <div><dt>1. Продукты без алкоголя, без доставки</dt><dd>3 818 ₽ · ≈ 955 ₽/чел.</dd></div>
-        <div><dt>Продукты с доставкой 649 ₽</dt><dd>4 467 ₽ · ≈ 1 117 ₽/чел.</dd></div>
-        <div><dt>2. На 24 коктейля</dt><dd>5 228 ₽ · ≈ 1 307 ₽/чел.</dd></div>
-          <div><dt>К столу: игристое и вино</dt><dd>980 ₽</dd></div>
-          <div><dt>Весь бар: коктейли + стол</dt><dd>6 208 ₽ · ≈ 1 552 ₽/чел.</dd></div>
-        <div class="sum"><dt>3. Еда + бар, без доставки</dt><dd>10 026 ₽ · ≈ 2 507 ₽/чел.</dd></div>
-        <div class="sum"><dt>Еда + бар, с доставкой</dt><dd>10 675 ₽ · ≈ 2 669 ₽/чел.</dd></div>
-      </dl>
-      <p>На 24 коктейля — 5 228 ₽ (≈ 1 307 ₽/чел.): Aperol 1 699 ₽ + игристое 479,99 ₽ + текила 0,7 л 1 899 ₽ (куплено в Перекрёстке) + сок J7 2 × 220 ₽ + гренадин 370 ₽ + грейпфрутовая газировка 240 ₽ + лайм 100 ₽. К столу дополнительно 980 ₽: игристое 479,99 ₽ под куранты и вино 500 ₽ к ужину. Весь бар — 6 208 ₽. Лёд — 0 ₽.</p>
+        <dl class="cart-lines">
+          <div><dt>1. Заказ Супер Ленты, 29.12<div class="sub">30 позиций: товары 4 682 ₽ + доставка 198 ₽ + сбор 89 ₽</div></dt><dd>4 969 ₽</dd></div>
+          <div><dt>Заказ Перекрёстка, 29.12<div class="sub">4 позиции: товары 1 487,3 ₽ + доставка 179 ₽ + сбор 70 ₽</div></dt><dd>1 736,3 ₽</dd></div>
+          <div><dt>Еда с доставкой: Лента + Перекрёсток<div class="sub">≈ 1 676,33 ₽ на человека</div></dt><dd>6 705,3 ₽</dd></div>
+          <div><dt>2. Алкоголь, чек Перекрёстка 28.12<div class="sub">≈ 1 139,50 ₽ на человека</div></dt><dd>4 557,98 ₽</dd></div>
+          <div><dt>Миксеры для коктейлей<div class="sub">уже входят в заказы еды</div></dt><dd>1 514 ₽</dd></div>
+          <div><dt>Бар с миксерами<div class="sub">алкоголь + миксеры, ≈ 1 518 ₽ на человека</div></dt><dd>6 071,98 ₽</dd></div>
+          <div class="sum"><dt>3. Всё куплено<div class="sub">еда с доставкой + алкоголь, ≈ 2 815,82 ₽ на человека</div></dt><dd>11 263,28 ₽</dd></div>
+        </dl>
+      <p>Алкоголь по чеку Перекрёстка 28.12 — 4 557,98 ₽: Aperol 1 699 ₽ + текила Olmeca 1 899 ₽ + игристое 2 × 479,99 ₽. На 24 коктейля — 5 451,99 ₽ (≈ 1 363 ₽/чел.): Aperol 1 699 ₽ + игристое 479,99 ₽ + текила 1 899 ₽ + сок J7 660 ₽ + гренадин Barline 241 ₽ + тоник Chillout 285 ₽ + лайм 188 ₽. Второе игристое под куранты — 479,99 ₽. Миксеры и лимоны (1 514 ₽) уже входят в заказы еды 29.12, поэтому всё купленное = еда с доставкой 6 705,3 ₽ + алкоголь 4 557,98 ₽ = 11 263,28 ₽.</p>
     </div>
-    <p class="shop-note">Название товара — ссылка на его страницу в Супер Ленте (откроется в новой вкладке). Отметки сохраняются в этом браузере — список можно закрыть и открыть позже. Перед покупкой проверьте, что уже есть дома: соль, перец, специи, масло.</p>
+    <p class="shop-note">Название товара — ссылка на его страницу в Супер Ленте (откроется в новой вкладке), если она есть. У каждой позиции указан магазин: Лента или Перекрёсток. Отметки сохраняются в этом браузере — список можно закрыть и открыть позже. Перед покупкой проверьте, что уже есть дома: соль, перец, специи, масло.</p>
   </div>
 </section>
 
@@ -912,54 +920,61 @@ section{scroll-margin-top:56px}
     });
   });
 
-  // Список покупок на 4 взрослых по ценам Супер Ленты (30 товаров)
-  // [название, количество, цена, старая цена или null, id товара, пометка о замене или '']
+  // Фактически купленные товары по заказам 29.12.2026: Супер Лента (30 позиций) и Перекрёсток (4 позиции), цены — сколько заплатили
+  // [название, количество, цена, старая цена или null, ссылка на товар, магазин и пометка или '']
   var DATA = [
     { dept: "Мясо и рыба", items: [
-      ["Тушка цыплёнка-бройлера Петелинка охлаждённая, вес", "≈ 1,7 кг", 450, null, "https://lenta.com/product/cyplenok-brojjler-tushka-1-sort-potroshjnaya-vu-ohl-ves-rossiya-626150/", "Лента, по Карте №1: ≈ 250–280 ₽/кг"],
-      ["Колбаса варёная «Докторская»", "≈ 350–400 г", 190, null, "", "Ориентир по цене Ленты ≈ 190 ₽"],
-      ["Форель Лента слабосолёная, филе-кусок, 200 г", "1 шт", 360, 550, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2b570f23-e241-4dc4-8a08-8200cb7d0e3a", ""],
-      ["Сельдь атлантическая Бочковая «Русское море», филе, 230 г", "1 шт", 160, 190, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=5042b8f3-01b2-4c24-9407-8ab0a9be6785", ""],
-      ["Прошутто Cortador, 80 г", "1 шт", 160, 250, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=4010fb1b-5592-4757-808e-4cea1f088053", ""],
-      ["Колбаса Черкизово Сервелетти, 85 г", "1 шт", 130, 180, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2afb9537-a6af-446e-af8c-c25eda4b6f90", ""]
+      ["Тушка цыплёнка-бройлера Петелинка охлаждённая, вес", "2,23 кг", 691.3, null, "", "Перекрёсток · 310 ₽/кг, доплата за вес 71,3 ₽"],
+      ["Колбаса Рублёвский Докторская варёная, 400 г", "1 шт", 230, null, "", "Лента"],
+      ["Форель Лента слабосолёная, филе-кусок, 200 г", "1 шт", 360, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2b570f23-e241-4dc4-8a08-8200cb7d0e3a", "Лента"],
+      ["Сельдь атлантическая Бочковая «Русское море», филе, 230 г", "1 шт", 160, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=5042b8f3-01b2-4c24-9407-8ab0a9be6785", "Лента"],
+      ["Прошутто Крудо Маркет Collection с трюфелем, 70 г", "1 шт", 367, null, "", "Перекрёсток"],
+      ["Колбаса Черкизово Сервелетти сырокопчёная, нарезка, 85 г", "1 шт", 130, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=2afb9537-a6af-446e-af8c-c25eda4b6f90", "Лента"]
     ]},
     { dept: "Овощи и зелень", items: [
-      ["Картофель, вес", "1 кг", 40, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=75184014-61c3-4669-9c18-91afe964958c", ""],
-      ["Картофель белый мытый, весовой", "0,7 кг", 42, 49, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=e7d2fedd-0d35-4177-a175-a8f015b432b9", "Замена: вместо беби-картофеля"],
-      ["Морковь, вес", "0,3 кг", 11, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=ae822ee9-cbe7-441e-ae6a-d30338e17815", ""],
-      ["Свёкла фасованная, 600 г", "1 шт", 70, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d469d2dd-bc44-490b-b4ca-c84f68709b13", ""],
-      ["Лук репчатый, вес", "0,5 кг", 22, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=07efdd04-8538-4711-b0cf-eea477cf83c6", ""],
-      ["Огурцы солёные «Традиции вкуса», 300 г", "1 шт", 100, 130, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=7ca1b9fe-222f-4f37-9e9b-4598a50160c2", ""],
-      ["Укроп Лента свежий, 50 г", "1 шт", 60, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=33c718d0-5f63-41c7-8ad2-9e0f75ff306f", ""],
-      ["Лук зелёный Лента, 100 г", "1 шт", 80, 100, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=a6e86807-8514-453c-a282-d3eb3ebca63b", ""],
-      ["Чеснок, вес", "0,1 кг", 34, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=1b94d538-37c1-4aff-8cc3-f6bcc2e28013", ""],
+      ["Картофель, вес", "1000 г", 38, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=75184014-61c3-4669-9c18-91afe964958c", "Лента"],
+      ["Картофель белый мытый, весовой", "500 г", 40, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=e7d2fedd-0d35-4177-a175-a8f015b432b9", "Лента"],
+      ["Морковь, вес", "500 г", 15, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=ae822ee9-cbe7-441e-ae6a-d30338e17815", "Лента"],
+      ["Свёкла фасованная, 600 г", "1 шт", 70, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d469d2dd-bc44-490b-b4ca-c84f68709b13", "Лента"],
+      ["Лук репчатый, вес", "500 г", 25, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=07efdd04-8538-4711-b0cf-eea477cf83c6", "Лента"],
+      ["Огурцы маринованные Бондюэль, корнишоны, 540 г", "1 шт", 220, null, "", "Лента"],
+      ["Укроп Лента свежий, 50 г", "1 шт", 60, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=33c718d0-5f63-41c7-8ad2-9e0f75ff306f", "Лента"],
+      ["Лук зелёный Лента свежий, 50 г", "2 шт", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=a6e86807-8514-453c-a282-d3eb3ebca63b", "Лента · 60 ₽/шт"],
+      ["Чеснок Фермерский, 100 г", "1 шт", 110, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=1b94d538-37c1-4aff-8cc3-f6bcc2e28013", "Лента"]
     ]},
     { dept: "Фрукты", items: [
-      ["Мандарины, вес", "1 кг", 190, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=28b8999b-bdb1-4cd4-a840-25e113357ca6", ""],
-      ["Лимоны, 2 шт (200 г)", "1 уп.", 130, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=80d64b2a-e5c6-459a-9cb7-756fd9ed0309", ""],
-      ["Апельсины, вес", "1 кг", 150, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3839572d-7f29-4f42-aee3-58901f59c409", ""],
+      ["Мандарины Абхазия, вес", "1000 г", 260, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=28b8999b-bdb1-4cd4-a840-25e113357ca6", "Лента"],
+      ["Лимоны, 2 шт (200 г)", "1 уп.", 140, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=80d64b2a-e5c6-459a-9cb7-756fd9ed0309", "Лента"],
+      ["Апельсины, вес", "700 г", 105, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3839572d-7f29-4f42-aee3-58901f59c409", "Лента"],
+      ["Лайм Маркет Fresh, упаковка 3 шт, 290 г", "1 уп.", 188, null, "", "Перекрёсток"]
     ]},
     { dept: "Сыры и молочка", items: [
-      ["Сыр Сыробогатов Пармезан, 180 г", "1 шт", 220, 330, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=41e95c0b-2f15-4ad1-a577-ab2b4fca6e15", "Самый выгодный кусковой пармезан в Ленте"],
-      ["Сыр MonBlu с голубой плесенью, 100 г", "1 шт", 170, 325, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d8b1bea7-2dc4-4ca5-af85-6e177ff33f0c", "Замена: вместо дорблю"],
-      ["Сыр творожный Hochland, 220 г", "1 шт", 150, 210, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=ac32b72c-9d54-49e9-bd1e-0c47be84d489", ""],
-      ["Майонез Слобода, 400 мл", "1 шт", 100, 120, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=222c3402-32fd-469b-84bc-7ba965975970", ""],
-      ["Яйцо «365 дней» С1, 10 шт", "1 уп.", 85, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=11a8d2d6-2beb-4af9-81a0-5f80b11c011a", ""]
+      ["Сыр Сыробогатов Пармезан 40%, 180 г", "1 шт", 220, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=41e95c0b-2f15-4ad1-a577-ab2b4fca6e15", "Лента"],
+      ["Сыр MonBlu с голубой плесенью 50%, 100 г", "1 шт", 170, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=d8b1bea7-2dc4-4ca5-af85-6e177ff33f0c", "Лента"],
+      ["Сыр творожный Hochland для кулинарии 65%, 400 г", "1 шт", 320, null, "", "Лента"],
+      ["Майонез Слобода на перепелиных яйцах 67%, 400 мл", "1 шт", 100, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=222c3402-32fd-469b-84bc-7ba965975970", "Лента"],
+      ["Яйцо куриное «365 дней» С1, 10 шт", "1 уп.", 85, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=11a8d2d6-2beb-4af9-81a0-5f80b11c011a", "Лента"]
     ]},
     { dept: "Бакалея", items: [
-      ["Мёд «Майский», 500 г", "1 шт", 180, 200, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=9caba35d-0ef7-416d-88c8-c2528f57cdbc", ""],
-      ["Багет", "1 шт", 60, null, "", "Ориентир ≈ 60 ₽"],
-      ["Тарталетки «Выбор Семьи», 180 г (30 шт)", "1 уп.", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=39b70e66-1beb-4202-9a60-ba23ff42ba64", ""],
-      ["Оливки «365 дней» без косточки, 280 г", "1 шт", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=8ab20587-c05f-46b1-a30e-7e9c518bdffb", ""],
-      ["Горошек Globus, 400 г", "1 шт", 100, 120, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3f8e3e16-cc8a-4542-be20-7d2ff5aebb26", ""],
+      ["Мёд натуральный цветочный «Майский», 500 г", "1 шт", 180, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=9caba35d-0ef7-416d-88c8-c2528f57cdbc", "Лента"],
+      ["Багет Лента Fresh Фитнес, 200 г", "1 шт", 65, null, "", "Лента"],
+      ["Тарталетки для икры «Выбор Семьи», 30 шт, 180 г", "1 уп.", 120, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=39b70e66-1beb-4202-9a60-ba23ff42ba64", "Лента"],
+      ["Оливки зелёные Бондюэль без косточки, 300 г", "1 шт", 160, null, "", "Лента"],
+      ["Горошек Globus, 400 г", "1 шт", 100, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=3f8e3e16-cc8a-4542-be20-7d2ff5aebb26", "Лента"],
+      ["Сироп Barline Гренадин, 375 мл", "1 шт", 241, null, "", "Перекрёсток · для коктейлей"]
     ]},
-    { dept: "Вода", items: [
-      ["Вода Святой Источник негазированная, 1,5 л", "1 шт", 67, 75, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=b339eba8-d925-4938-85fa-746d8529ea71", ""],
-      ["Вода Святой Источник газированная, 1,5 л", "1 шт", 67, 75, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=c232b2f8-d2ed-42f0-a10b-36172609dbc2", ""]
+    { dept: "Напитки и вода", items: [
+      ["Сок J7 Апельсин, 0,97 л", "3 шт", 660, null, "", "Лента · 220 ₽/шт, для коктейлей"],
+      ["Тоник Chillout Горький грейпфрут, 0,9 л", "3 шт", 285, null, "", "Лента · 95 ₽/шт, для Паломы"],
+      ["Вода Святой Источник негазированная, 1,5 л", "1 шт", 67, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=b339eba8-d925-4938-85fa-746d8529ea71", "Лента"],
+      ["Вода Святой Источник газированная, 1,5 л", "1 шт", 67, null, "https://market-delivery.yandex.ru/retail/lenta_onlajn?item=c232b2f8-d2ed-42f0-a10b-36172609dbc2", "Лента"]
     ]}
   ];
 
-  function rub(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
+  function rub(n){
+    var p = (Math.round(n * 100) / 100).toFixed(2).replace(/\.?0+$/, '').split('.');
+    return p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + (p[1] ? ',' + p[1] : '') + ' ₽';
+  }
 
   var KEY = 'ny-menu-2027-unchecked-v11'; // по умолчанию всё куплено (29.12.2026)
   var saved = {};
