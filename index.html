@@ -219,6 +219,19 @@ section{scroll-margin-top:56px}
 .final-table{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .final-table img{width:100%;height:auto}
 .final-table figcaption{padding:12px 16px 14px;color:var(--muted);font-size:14.5px}
+
+/* Пошаговые рецепты с фото */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps .step{margin:0;background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.step-text{display:flex;gap:10px;align-items:flex-start;padding:12px}
+.step-n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#22170f;font-weight:700;font-size:14px;display:grid;place-content:center;line-height:1}
+.step-text p{margin:2px 0 0;color:#e6d6c3;font-size:15px;line-height:1.45}
+.steps .step img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-top:auto}
+@media (min-width:761px){
+  .recipe .steps .step{display:grid;grid-template-columns:1fr minmax(260px,42%);align-items:stretch}
+  .recipe .steps .step img{height:100%;aspect-ratio:auto;min-height:200px}
+  .recipe .steps .step-text{align-items:center;padding:16px}
+}
 </style>
 </head>
 <body>
@@ -440,11 +453,23 @@ section{scroll-margin-top:56px}
           </ul>
           <p class="taste">Пропорция: 1 часть текилы и почти 4 части тоника Chillout Горький грейпфрут, плюс сок лайма.</p>
           <h4>Как сделать</h4>
-          <ol>
-            <li>По желанию сделать соляную каёмку: край бокала смочить соком лайма и обмакнуть в соль.</li>
-            <li>Наполнить обычный бокал льдом.</li>
-            <li>Влить 40 мл светлой текилы и сок дольки лайма.</li>
-            <li>Долить 150 мл тоника Chillout Горький грейпфрут и аккуратно перемешать ложкой. Шейкер не нужен.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>По желанию сделать соляную каёмку: край бокала смочить соком лайма и обмакнуть в соль.</p></div>
+              <img src="images/steps/paloma-1.jpg" alt="Край бокала для Паломы обмакивают в соль, рядом лежит лайм" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Наполнить обычный бокал льдом.</p></div>
+              <img src="images/steps/paloma-2.jpg" alt="Бокал с соляной каёмкой наполняют льдом" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Влить 40 мл светлой текилы и сок дольки лайма.</p></div>
+              <img src="images/steps/paloma-3.jpg" alt="В бокал со льдом и соляной каёмкой вливают светлую текилу, рядом лайм" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Долить 150 мл тоника Chillout Горький грейпфрут и аккуратно перемешать ложкой. Шейкер не нужен.</p></div>
+              <img src="images/steps/paloma-4.jpg" alt="В Палому доливают грейпфрутовый тоник и перемешивают ложкой" loading="lazy" width="900" height="675">
+            </li>
           </ol>
           <h4>На 8 бокалов · по 2 на человека</h4>
           <ul>
@@ -471,11 +496,23 @@ section{scroll-margin-top:56px}
           </ul>
           <p class="taste">Пропорция: 3 части игристого, 2 части Aperol, 1 часть газированной воды.</p>
           <h4>Как сделать</h4>
-          <ol>
-            <li>Наполнить большой бокал льдом.</li>
-            <li>Влить игристое, затем Aperol, затем газированную воду.</li>
-            <li>Аккуратно перемешать ложкой один раз.</li>
-            <li>Украсить долькой апельсина.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Наполнить большой бокал льдом.</p></div>
+              <img src="images/steps/aperol-1.jpg" alt="Большой бокал для Апероль Шприца наполняют льдом" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Влить игристое, затем Aperol, затем газированную воду.</p></div>
+              <img src="images/steps/aperol-2.jpg" alt="В большой бокал со льдом и игристым вливают Aperol" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Аккуратно перемешать ложкой один раз.</p></div>
+              <img src="images/steps/aperol-3.jpg" alt="Апероль Шприц аккуратно перемешивают ложкой" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Украсить долькой апельсина.</p></div>
+              <img src="images/steps/aperol-4.jpg" alt="Апероль Шприц украшают долькой апельсина" loading="lazy" width="900" height="675">
+            </li>
           </ol>
           <h4>На 8 бокалов · по 2 на человека</h4>
           <ul>
@@ -501,11 +538,23 @@ section{scroll-margin-top:56px}
           </ul>
           <p class="taste">Пропорция: 1 часть текилы и 3 части апельсинового сока, плюс немного гренадина.</p>
           <h4>Как сделать</h4>
-          <ol>
-            <li>Наполнить высокий бокал льдом.</li>
-            <li>Влить текилу, затем апельсиновый сок и перемешать ложкой.</li>
-            <li>Медленно влить гренадин тонкой струйкой по стенке бокала — он опустится на дно и даст красный градиент.</li>
-            <li>Не перемешивать, украсить долькой апельсина.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Наполнить высокий бокал льдом.</p></div>
+              <img src="images/steps/sunrise-1.jpg" alt="Высокий бокал для Текилы Санрайз наполняют льдом" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Влить текилу, затем апельсиновый сок и перемешать ложкой.</p></div>
+              <img src="images/steps/sunrise-2.jpg" alt="В высоком бокале со льдом перемешивают текилу и апельсиновый сок" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Медленно влить гренадин тонкой струйкой по стенке бокала — он опустится на дно и даст красный градиент.</p></div>
+              <img src="images/steps/sunrise-3.jpg" alt="В Текилу Санрайз медленно вливают гренадин, образуется красный градиент" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Не перемешивать, украсить долькой апельсина.</p></div>
+              <img src="images/steps/sunrise-4.jpg" alt="Текилу Санрайз украшают долькой апельсина" loading="lazy" width="900" height="675">
+            </li>
           </ol>
           <h4>На 8 бокалов · по 2 на человека</h4>
           <ul>
@@ -604,11 +653,23 @@ section{scroll-margin-top:56px}
             <li>Укроп — несколько веточек</li>
           </ul>
           <h4>Приготовление</h4>
-          <ol>
-            <li>Размять творожный сыр вилкой, добавить мелко нарезанный укроп.</li>
-            <li>Переложить сыр в кондитерский мешок или плотный пакет со срезанным уголком.</li>
-            <li>За 30–40 минут до подачи выдавить в каждую тарталетку примерно по чайной ложке сыра.</li>
-            <li>Сверху положить по ½ чайной ложки икры, украсить веточкой укропа.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Размять творожный сыр вилкой и добавить мелко нарезанный укроп.</p></div>
+              <img src="images/steps/tartlets-1.jpg" alt="Творожный сыр с мелко нарезанным укропом разминают вилкой в миске" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Переложить сыр в кондитерский мешок или плотный пакет со срезанным уголком.</p></div>
+              <img src="images/steps/tartlets-2.jpg" alt="Сыр с укропом переложен в плотный пакет со срезанным уголком" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>За 30–40 минут до подачи выдавить в каждую тарталетку примерно по чайной ложке сыра.</p></div>
+              <img src="images/steps/tartlets-3.jpg" alt="Сыр с укропом выдавливают из пакета в песочные тарталетки" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Сверху положить по ½ чайной ложки икры и украсить веточкой укропа.</p></div>
+              <img src="images/steps/tartlets-4.jpg" alt="Готовые тарталетки с творожным сыром, красной икрой и веточкой укропа" loading="lazy" width="900" height="675">
+            </li>
           </ol>
           <p class="r-tip">Не наполнять заранее: тарталетки размокают.</p>
         </div>
@@ -626,12 +687,27 @@ section{scroll-margin-top:56px}
             <li>Лимон — ½ шт. (несколько капель сока)</li>
           </ul>
           <h4>Приготовление</h4>
-          <ol>
-            <li>Смешать творожный сыр с мелко нарезанным укропом и цедрой лимона.</li>
-            <li>Нарезать багет ломтиками наискосок и подсушить в духовке при 180 °C 7–10 минут до хрустящей корочки. Остудить.</li>
-            <li>Намазать каждый ломтик творожным сыром с укропом.</li>
-            <li>Сверху положить ломтик слабосолёной форели, каплю лимонного сока и веточку укропа.</li>
-            <li>Подавать в течение 20–30 минут, чтобы багет остался хрустящим.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Смешать творожный сыр с мелко нарезанным укропом и цедрой лимона.</p></div>
+              <img src="images/steps/bruschetta-1.jpg" alt="Творожный сыр, смешанный с нарезанным укропом и цедрой лимона" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Нарезать багет ломтиками наискосок и подсушить в духовке при 180 °C 7–10 минут до хрустящей корочки. Остудить.</p></div>
+              <img src="images/steps/bruschetta-2.jpg" alt="Ломтики багета, нарезанные наискосок и подсушенные в духовке" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Намазать каждый ломтик творожным сыром с укропом.</p></div>
+              <img src="images/steps/bruschetta-3.jpg" alt="На подсушенные ломтики багета намазывают творожный сыр с укропом" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Сверху положить ломтик слабосолёной форели, каплю лимонного сока и веточку укропа.</p></div>
+              <img src="images/steps/bruschetta-4.jpg" alt="На брускетты с творожным сыром выкладывают ломтики слабосолёной форели" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">5</span><p>Подавать в течение 20–30 минут, чтобы багет остался хрустящим.</p></div>
+              <img src="images/steps/bruschetta-5.jpg" alt="Готовые брускетты с форелью, творожным сыром и укропом на блюде" loading="lazy" width="900" height="675">
+            </li>
           </ol>
         </div>
       </details>
@@ -650,11 +726,23 @@ section{scroll-margin-top:56px}
             <li>Мёд «Майский» — 2–3 ст. л.</li>
           </ul>
           <h4>Приготовление</h4>
-          <ol>
-            <li>Достать сыры и мясную нарезку из холодильника за 30 минут до подачи.</li>
-            <li>Пармезан наломать крупными кусками, MonBlu нарезать кубиками.</li>
-            <li>Прошутто свернуть свободными складками, колбасу разложить веером.</li>
-            <li>Добавить оливки и орехи, мёд подать в маленькой пиале.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Достать сыры и мясную нарезку из холодильника за 30 минут до подачи.</p></div>
+              <img src="images/steps/antipasti-1.jpg" alt="Пармезан, сыр с голубой плесенью, прошутто, колбаса, оливки и грецкие орехи на доске" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Пармезан наломать крупными кусками, сыр MonBlu нарезать кубиками.</p></div>
+              <img src="images/steps/antipasti-2.jpg" alt="Пармезан ломают крупными кусками, рядом кубики сыра с голубой плесенью" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Прошутто свернуть свободными складками, колбасу разложить веером.</p></div>
+              <img src="images/steps/antipasti-3.jpg" alt="Прошутто, свёрнутое свободными складками, и колбаса, разложенная веером" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Добавить оливки и грецкие орехи, мёд подать в маленькой пиале.</p></div>
+              <img src="images/steps/antipasti-4.jpg" alt="Готовая антипасти-тарелка с сырами, прошутто, колбасой, оливками, орехами и пиалой мёда" loading="lazy" width="900" height="675">
+            </li>
           </ol>
         </div>
       </details>
@@ -675,12 +763,27 @@ section{scroll-margin-top:56px}
             <li>Соль, перец, немного оливкового масла</li>
           </ul>
           <h4>Приготовление</h4>
-          <ol>
-            <li>Колбасу очистить от оболочки.</li>
-            <li>Картофель, морковь и яйца отварить, остудить и очистить.</li>
-            <li>Всё нарезать кубиком примерно 1 см, огурцы слегка отжать.</li>
-            <li>Добавить горошек без жидкости, посолить, заправить майонезом и перемешать.</li>
-            <li>Выложить в кольцо, сверху — икру.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Снять оболочку с варёной колбасы «Докторская».</p></div>
+              <img src="images/steps/olivier-1.jpg" alt="С варёной колбасы «Докторская» снимают оболочку" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Картофель, морковь и яйца отварить, остудить и очистить.</p></div>
+              <img src="images/steps/olivier-2.jpg" alt="Картофель, морковь и яйца варятся в кастрюле" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Всё нарезать кубиком примерно 1 см, корнишоны слегка отжать.</p></div>
+              <img src="images/steps/olivier-3.jpg" alt="Кубики варёного картофеля, моркови, яиц, колбасы и корнишонов на доске" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Добавить горошек без жидкости, посолить, заправить майонезом и перемешать.</p></div>
+              <img src="images/steps/olivier-4.jpg" alt="В миску с нарезанным салатом и горошком добавляют майонез" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">5</span><p>Выложить в кольцо, сверху — икру.</p></div>
+              <img src="images/steps/olivier-5.jpg" alt="Оливье, выложенный в кольцо и украшенный красной икрой" loading="lazy" width="900" height="675">
+            </li>
           </ol>
         </div>
       </details>
@@ -700,12 +803,31 @@ section{scroll-margin-top:56px}
             <li>Зелёный лук — для украшения</li>
           </ul>
           <h4>Приготовление</h4>
-          <ol>
-            <li>Свёклу, картофель, морковь и яйца отварить, остудить и очистить.</li>
-            <li>Сельдь и лук нарезать мелким кубиком, овощи и яйца натереть на крупной тёрке.</li>
-            <li>Выложить слоями, промазывая каждый майонезом: картофель → сельдь с луком → морковь → яйца → свёкла.</li>
-            <li>Накрыть и убрать в холодильник на ночь.</li>
-            <li>Перед подачей посыпать зелёным луком.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Свёклу, картофель, морковь и яйца отварить, остудить и очистить.</p></div>
+              <img src="images/steps/shuba-1.jpg" alt="Варёные свёкла, картофель, морковь и яйца остывают на тарелке" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Сельдь и лук нарезать мелким кубиком.</p></div>
+              <img src="images/steps/shuba-2.jpg" alt="Филе сельди и репчатый лук, нарезанные мелким кубиком" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Овощи и яйца натереть на крупной тёрке.</p></div>
+              <img src="images/steps/shuba-3.jpg" alt="Варёную свёклу натирают на тёрке, рядом тёртые картофель, морковь и яйца" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Выложить слоями, промазывая каждый майонезом: картофель → сельдь с луком → морковь → яйца → свёкла.</p></div>
+              <img src="images/steps/shuba-4.jpg" alt="Первый слой салата — тёртый картофель, сверху выкладывают майонез" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">5</span><p>Накрыть и убрать в холодильник на ночь.</p></div>
+              <img src="images/steps/shuba-5.jpg" alt="Накрытую сельдь под шубой убирают в холодильник" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">6</span><p>Перед подачей посыпать зелёным луком.</p></div>
+              <img src="images/steps/shuba-6.jpg" alt="Готовую сельдь под шубой посыпают зелёным луком" loading="lazy" width="900" height="675">
+            </li>
           </ol>
         </div>
       </details>
@@ -723,14 +845,35 @@ section{scroll-margin-top:56px}
             <li>Соль, перец</li>
           </ul>
           <h4>Приготовление</h4>
-          <ol>
-            <li>Курицу обсушить, удалить лишний жир, наколоть кожу вилкой, не задевая мясо.</li>
-            <li>Натереть солью, перцем, тимьяном и розмарином. Оставить в холодильнике на ночь.</li>
-            <li>Внутрь положить дольки апельсина и чеснок. Отверстие скрепить зубочистками.</li>
-            <li>Выложить грудкой вверх на решётку над противнем с водой. Запекать при 180 °C 1 ч 15 мин — 1 ч 30 мин, один раз перевернув.</li>
-            <li>Глазурь: смешать мёд, соевый соус и сок половины апельсина.</li>
-            <li>За 20 минут до конца смазать курицу глазурью и повторить ещё раз. Готовность — прозрачный сок при проколе бедра.</li>
-            <li>Дать отдохнуть 15 минут под фольгой, нарезать и подать с запечёнными дольками апельсина.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Курицу обсушить, удалить лишний жир, наколоть кожу вилкой, не задевая мясо.</p></div>
+              <img src="images/steps/chicken-1.jpg" alt="Кожу целой подготовленной курицы накалывают вилкой" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Натереть солью, перцем, тимьяном и розмарином. Оставить в холодильнике на ночь.</p></div>
+              <img src="images/steps/chicken-2.jpg" alt="Целую курицу натирают солью, перцем, сушёными тимьяном и розмарином" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Внутрь положить дольки апельсина и чеснок. Отверстие скрепить зубочистками.</p></div>
+              <img src="images/steps/chicken-3.jpg" alt="Внутрь курицы кладут дольки апельсина и чеснок" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Выложить грудкой вверх на решётку над противнем с водой. Запекать при 180 °C 1 ч 15 мин — 1 ч 30 мин, один раз перевернув.</p></div>
+              <img src="images/steps/chicken-4.jpg" alt="Целая курица запекается в духовке на решётке над противнем с водой" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">5</span><p>Глазурь: смешать мёд, соевый соус и сок половины апельсина.</p></div>
+              <img src="images/steps/chicken-5.jpg" alt="В миске смешивают мёд, соевый соус и сок апельсина для глазури" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">6</span><p>За 20 минут до конца смазать курицу глазурью и повторить ещё раз. Готовность — прозрачный сок при проколе бедра.</p></div>
+              <img src="images/steps/chicken-6.jpg" alt="Курицу смазывают медово-соевой глазурью" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">7</span><p>Дать отдохнуть 15 минут под фольгой, нарезать и подать с запечёнными дольками апельсина.</p></div>
+              <img src="images/steps/chicken-7.jpg" alt="Отдохнувшую под фольгой курицу нарезают и подают с запечёнными апельсинами" loading="lazy" width="900" height="675">
+            </li>
           </ol>
         </div>
       </details>
@@ -747,11 +890,23 @@ section{scroll-margin-top:56px}
             <li>Соль, перец</li>
           </ul>
           <h4>Приготовление</h4>
-          <ol>
-            <li>Картофель нарезать крупными дольками, залить холодной водой и довести до кипения, варить 8–10 минут.</li>
-            <li>Слить воду, встряхнуть кастрюлю с крышкой, чтобы края стали шероховатыми.</li>
-            <li>Перемешать с оливковым маслом, раздавленным чесноком, розмарином, солью и перцем.</li>
-            <li>Выложить на противень в один слой и запекать при 200 °C 35–40 минут, один раз перевернув, до золотистой корочки.</li>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-text"><span class="step-n">1</span><p>Картофель нарезать крупными дольками, залить холодной водой и довести до кипения, варить 8–10 минут.</p></div>
+              <img src="images/steps/potatoes-1.jpg" alt="Крупные дольки белого картофеля варятся в кастрюле" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">2</span><p>Слить воду, встряхнуть кастрюлю с крышкой, чтобы края стали шероховатыми.</p></div>
+              <img src="images/steps/potatoes-2.jpg" alt="Кастрюлю со слитой водой встряхивают, делая края картофеля шероховатыми" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">3</span><p>Перемешать с оливковым маслом, раздавленным чесноком, розмарином, солью и перцем.</p></div>
+              <img src="images/steps/potatoes-3.jpg" alt="Картофель перемешивают с оливковым маслом, чесноком, розмарином, солью и перцем" loading="lazy" width="900" height="675">
+            </li>
+            <li class="step">
+              <div class="step-text"><span class="step-n">4</span><p>Выложить на противень в один слой и запекать при 200 °C 35–40 минут, один раз перевернув, до золотистой корочки.</p></div>
+              <img src="images/steps/potatoes-4.jpg" alt="Золотистый запечённый картофель с розмарином и чесноком на противне" loading="lazy" width="900" height="675">
+            </li>
           </ol>
           <p class="r-tip">Можно поставить противень под решётку с курицей — стекающий жир сделает картофель румянее.</p>
         </div>
